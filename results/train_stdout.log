@@ -1,0 +1,1317 @@
+using device: cuda
+total desired batch size: 524288
+=> calculated gradient accumulation steps: 16
+found 101 shards for split train
+validation: 163,840 tokens (80 sequences of 2048) from the start of the val split
+vocab size: 267818 (padded to 267904), eot id: 267817
+parameters: total=582,668,288 (582.67M) | body=308,334,592 (308.33M) | emb=274,333,696 (274.33M)
+estimated FLOPs/token: 3.798G | peak BF16: 500.0 TFLOPS/GPU
+num decayed parameter tensors: 97, with 582,615,040 parameters
+num non-decayed parameter tensors: 97, with 53,248 parameters
+using fused AdamW: True
+no checkpoint found at /home/wayokan/ktlm-log/ckpt_latest.pt, starting from scratch
+/usr/local/lib/python3.12/dist-packages/torch/nn/functional.py:2920: UserWarning: Mismatch dtype between input and weight: input dtype = c10::BFloat16, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+validation loss: 12.7021
+Generating train split:   0%|          | 0/8939 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 8939/8939 [00:00<00:00, 1809676.78 examples/s]
+Generating validation split:   0%|          | 0/1119 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 1119/1119 [00:00<00:00, 744515.57 examples/s]
+JCommonsenseQA accuracy: acc_norm=192/1119=0.1716 | acc_sum=178/1119=0.1591
+step     0 | loss: 12.716152 | lr 1.5000e-06 | norm: 4.8575 | dt: 35773.39ms | tok/sec: 14655.81 | mfu: 11.13%
+step    50 | loss: 9.864896 | lr 7.6500e-05 | norm: 1.6530 | dt: 8866.04ms | tok/sec: 59134.37 | mfu: 44.91%
+step   100 | loss: 8.073368 | lr 1.5150e-04 | norm: 0.8719 | dt: 8867.53ms | tok/sec: 59124.47 | mfu: 44.91%
+step   150 | loss: 7.276324 | lr 2.2650e-04 | norm: 0.8623 | dt: 8877.13ms | tok/sec: 59060.53 | mfu: 44.86%
+step   200 | loss: 6.684063 | lr 3.0150e-04 | norm: 0.9889 | dt: 8880.46ms | tok/sec: 59038.41 | mfu: 44.84%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 250, 3.3s)
+step   250 | loss: 6.107547 | lr 3.7650e-04 | norm: 0.6572 | dt: 8866.61ms | tok/sec: 59130.61 | mfu: 44.91%
+step   300 | loss: 5.860239 | lr 4.5150e-04 | norm: 0.5561 | dt: 8875.08ms | tok/sec: 59074.18 | mfu: 44.87%
+step   350 | loss: 5.617070 | lr 5.2650e-04 | norm: 0.4270 | dt: 8875.76ms | tok/sec: 59069.62 | mfu: 44.87%
+step   400 | loss: 5.341157 | lr 6.0150e-04 | norm: 0.4064 | dt: 8882.02ms | tok/sec: 59028.03 | mfu: 44.83%
+step   450 | loss: 5.137777 | lr 6.7650e-04 | norm: 0.4007 | dt: 8880.63ms | tok/sec: 59037.23 | mfu: 44.84%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 500, 14.7s)
+validation loss: 4.6144
+JCommonsenseQA accuracy: acc_norm=348/1119=0.3110 | acc_sum=309/1119=0.2761
+sample 0: 日本の首都は、その他に、多くの多くの種類がありますや効果を有しています。
+■ [PR]
+・サンジェル協会で開催
+・国際公開
+・国際展開の祭典である「ハングループ」は、国々や国から取り立てられ、国の
+sample 1: 人工知能の発展により、私たちの生活は、その「異例」に当たる。
+「自己肯定で、あなたの健康のため、すべての人が持っていることは、私たち自身が必要とすることである。
+私の目標は、あなたがあなたの人生を、より良いものにすることは、私たちもあなたが持っている。それ
+sample 2: The theory of relativity states that an assumption is a type of motion of fundamental physics. In physics, these methods can work together using advanced physics to enhance overall stability and potential energy.
+
+The principle can reduce demand in three categories:
+- **Fusion equilibrium**: For the **60
+sample 3: def fibonacci(n):
+max_of = 500
+max_of = 200
+
+#### Conclusion
+
+The probability is:
+1. For each term and negative terms, the number is:
+
+```
+1. $10 \times -24 \times -42 \times -32 \times 12 \times -28 \times
+step   500 | loss: 4.814918 | lr 7.5150e-04 | norm: 0.4074 | dt: 8833.30ms | tok/sec: 59353.59 | mfu: 45.08%
+step   550 | loss: 4.699792 | lr 8.2650e-04 | norm: 0.3148 | dt: 8878.70ms | tok/sec: 59050.10 | mfu: 44.85%
+step   600 | loss: 4.603947 | lr 9.0150e-04 | norm: 0.3451 | dt: 8881.07ms | tok/sec: 59034.36 | mfu: 44.84%
+step   650 | loss: 4.523191 | lr 9.7650e-04 | norm: 0.2876 | dt: 8881.62ms | tok/sec: 59030.64 | mfu: 44.84%
+step   700 | loss: 4.281856 | lr 1.0515e-03 | norm: 0.9674 | dt: 8881.50ms | tok/sec: 59031.44 | mfu: 44.84%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 750, 14.7s)
+step   750 | loss: 4.259968 | lr 1.1265e-03 | norm: 0.2294 | dt: 8844.91ms | tok/sec: 59275.67 | mfu: 45.02%
+step   800 | loss: 4.278849 | lr 1.2015e-03 | norm: 0.2039 | dt: 8880.46ms | tok/sec: 59038.37 | mfu: 44.84%
+step   850 | loss: 4.230293 | lr 1.2765e-03 | norm: 0.2165 | dt: 8878.37ms | tok/sec: 59052.29 | mfu: 44.85%
+step   900 | loss: 4.104383 | lr 1.3515e-03 | norm: 0.6153 | dt: 8876.16ms | tok/sec: 59067.01 | mfu: 44.86%
+step   950 | loss: 4.157112 | lr 1.4265e-03 | norm: 0.1981 | dt: 8882.93ms | tok/sec: 59021.98 | mfu: 44.83%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 1000, 14.6s)
+validation loss: 3.7870
+JCommonsenseQA accuracy: acc_norm=433/1119=0.3870 | acc_sum=437/1119=0.3905
+sample 0: 日本の首都は、
+中国の東アジアの名高い中国伝統食を使った調理の普及策について、
+沖縄の現状や課題についてまとめてみました。
+沖縄のルーツ
+日本各地の文化人類を守るという基本的な考え方で、日本の農業を支える伝統伝統文化の
+sample 1: 人工知能の発展により、私たちの生活は大きく変わってきました。
+現在では、
+「生活」
+を担っている時代です。
+そんな社会が変化してきた現代においては、
+「生活」は重要となってくるのは「社会」です。
+つまり私たちの生活には、新しい
+sample 2: The theory of relativity states that for a car travelled about 18 hours, when car travelled to the car until it opened and the car crashed into a building, the city was in motion with great pressure.
+Because of its generality, the car’s motion went down to the car until it opened
+sample 3: def fibonacci(n):
+
+        return max_n
+
+    def fibonacci(self) -> int:
+        return self.fibonacci(n)
+
+    def __lt__(self, other: "Value"
+
+
+if __name__ == "__main__":
+    return None
+
+    while not all(primes) > 1 and all(primes) > 1
+
+    #
+step  1000 | loss: 4.208430 | lr 1.5000e-03 | norm: 0.2613 | dt: 8838.48ms | tok/sec: 59318.78 | mfu: 45.05%
+step  1050 | loss: 3.962238 | lr 1.5000e-03 | norm: 0.1772 | dt: 8880.86ms | tok/sec: 59035.75 | mfu: 44.84%
+step  1100 | loss: 3.918111 | lr 1.5000e-03 | norm: 0.1487 | dt: 8883.62ms | tok/sec: 59017.40 | mfu: 44.83%
+step  1150 | loss: 3.944414 | lr 1.5000e-03 | norm: 0.1346 | dt: 8876.80ms | tok/sec: 59062.72 | mfu: 44.86%
+step  1200 | loss: 3.940794 | lr 1.5000e-03 | norm: 0.1854 | dt: 8885.82ms | tok/sec: 59002.76 | mfu: 44.81%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 1250, 14.6s)
+step  1250 | loss: 3.965783 | lr 1.5000e-03 | norm: 0.3103 | dt: 8845.48ms | tok/sec: 59271.83 | mfu: 45.02%
+step  1300 | loss: 3.751596 | lr 1.5000e-03 | norm: 0.1331 | dt: 8877.68ms | tok/sec: 59056.85 | mfu: 44.86%
+step  1350 | loss: 3.833669 | lr 1.5000e-03 | norm: 0.1800 | dt: 8875.35ms | tok/sec: 59072.35 | mfu: 44.87%
+step  1400 | loss: 3.716169 | lr 1.5000e-03 | norm: 0.1451 | dt: 8882.23ms | tok/sec: 59026.60 | mfu: 44.83%
+step  1450 | loss: 3.730077 | lr 1.5000e-03 | norm: 0.1785 | dt: 8892.10ms | tok/sec: 58961.11 | mfu: 44.78%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 1500, 14.7s)
+validation loss: 3.4741
+JCommonsenseQA accuracy: acc_norm=481/1119=0.4298 | acc_sum=501/1119=0.4477
+sample 0: 日本の首都は、日本の首都である東京都、市である。日本は、国民の総数が高いほど、大都市化しており、都市化社会における都市化から、大都市化したものである。そのため、大都市化された日本においては、その首都として、東京都の位置を決める
+sample 1: 人工知能の発展により、私たちの生活はより便利になりました。
+さらに、人工知能は社会的にも安全にも重要な役割を果たしました。
+この変化は、人々の生活や教育活動に大きな影響を与えます。
+これにより、人工知能は社会的にも安全にも役に立ちます。
+この変化は
+sample 2: The theory of relativity states that for atomic ions or ions, mass, mass, and mass must be as atomic ions.
+For aqueous ions, the atomic ions in question is roughly identical to the atomic ions in atomic ions.
+The atomic ions in
+sample 3: def fibonacci(n):
+return self.fib(0) == 1
+
+def fibonacci(5):
+    if n <= 0:
+        return 2  # Return 3 in array (5×5)
+    for i in range(n):
+        fib[i] = fib[i+1]  # fib[i+1] ∘ (0-7) = 0
+step  1500 | loss: 3.661787 | lr 1.5000e-03 | norm: 0.1171 | dt: 8839.06ms | tok/sec: 59314.90 | mfu: 45.05%
+step  1550 | loss: 3.704594 | lr 1.5000e-03 | norm: 0.1274 | dt: 8886.94ms | tok/sec: 58995.34 | mfu: 44.81%
+step  1600 | loss: 3.582632 | lr 1.5000e-03 | norm: 0.1292 | dt: 8883.94ms | tok/sec: 59015.23 | mfu: 44.82%
+step  1650 | loss: 3.707643 | lr 1.5000e-03 | norm: 0.1437 | dt: 8878.54ms | tok/sec: 59051.16 | mfu: 44.85%
+step  1700 | loss: 3.805708 | lr 1.5000e-03 | norm: 0.1531 | dt: 8882.15ms | tok/sec: 59027.18 | mfu: 44.83%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 1750, 14.6s)
+step  1750 | loss: 3.645649 | lr 1.5000e-03 | norm: 0.1128 | dt: 8845.73ms | tok/sec: 59270.19 | mfu: 45.02%
+step  1800 | loss: 3.741147 | lr 1.5000e-03 | norm: 0.1275 | dt: 8885.43ms | tok/sec: 59005.34 | mfu: 44.82%
+step  1850 | loss: 3.643510 | lr 1.5000e-03 | norm: 0.1026 | dt: 8880.95ms | tok/sec: 59035.15 | mfu: 44.84%
+step  1900 | loss: 3.574348 | lr 1.5000e-03 | norm: 0.1217 | dt: 8879.85ms | tok/sec: 59042.44 | mfu: 44.84%
+step  1950 | loss: 3.530804 | lr 1.5000e-03 | norm: 0.1083 | dt: 8888.24ms | tok/sec: 58986.73 | mfu: 44.80%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 2000, 14.7s)
+validation loss: 3.3234
+JCommonsenseQA accuracy: acc_norm=529/1119=0.4727 | acc_sum=557/1119=0.4978
+sample 0: 日本の首都は、日本の首都である、と言われている。確かに、日本の首都である国の首都とは、大きく違うように思えるが、日本独自の首都の首都である国は、ほぼ同じである。
+この２つの首都に分かれていて、日本独自の首都を持つ国と
+sample 1: 人工知能の発展により、私たちの生活はより便利で快適になります。人工知能は、世界をよりよくするための新しいプラットフォームです。人工知能は、AIに基づいて構築された膨大なAIデータと計算によって処理され、AIによって生成されたデータを分析します。人工知能は現在、AIとデジタル
+sample 2: The theory of relativity states that an observer may have an outsized grasp of consciousness. The theory, called ‘the theory of relativity’, is the theory that allows a body to function by an outsized unified sense of consciousness.
+It is thought that consciousness is consciousness of consciousness and the
+sample 3: def fibonacci(n):
+return self. fib(n fibonacci(n-1)); // For n > 2
+def fib(n):
+return f(n fibonacci(n-1)); // For n > -1
+
+// Calculate the nth fibonacci number
+if (n <= 1) {
+return "1"
+n = 2
+step  2000 | loss: 3.664107 | lr 1.5000e-03 | norm: 0.1182 | dt: 8832.05ms | tok/sec: 59361.97 | mfu: 45.09%
+step  2050 | loss: 3.579304 | lr 1.5000e-03 | norm: 0.1161 | dt: 8880.81ms | tok/sec: 59036.05 | mfu: 44.84%
+step  2100 | loss: 3.515210 | lr 1.5000e-03 | norm: 0.1106 | dt: 8876.67ms | tok/sec: 59063.57 | mfu: 44.86%
+step  2150 | loss: 3.586137 | lr 1.5000e-03 | norm: 0.1015 | dt: 8871.28ms | tok/sec: 59099.51 | mfu: 44.89%
+step  2200 | loss: 3.595630 | lr 1.5000e-03 | norm: 0.1195 | dt: 8873.53ms | tok/sec: 59084.51 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 2250, 14.7s)
+step  2250 | loss: 3.522155 | lr 1.5000e-03 | norm: 0.1146 | dt: 8840.74ms | tok/sec: 59303.64 | mfu: 45.04%
+step  2300 | loss: 3.509183 | lr 1.5000e-03 | norm: 0.1059 | dt: 8876.07ms | tok/sec: 59067.60 | mfu: 44.86%
+step  2350 | loss: 3.648477 | lr 1.5000e-03 | norm: 0.1122 | dt: 8873.68ms | tok/sec: 59083.48 | mfu: 44.88%
+step  2400 | loss: 3.485850 | lr 1.5000e-03 | norm: 0.0918 | dt: 8874.06ms | tok/sec: 59080.95 | mfu: 44.87%
+step  2450 | loss: 3.415424 | lr 1.5000e-03 | norm: 0.1057 | dt: 8867.57ms | tok/sec: 59124.18 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 2500, 14.6s)
+validation loss: 3.2226
+JCommonsenseQA accuracy: acc_norm=528/1119=0.4718 | acc_sum=557/1119=0.4978
+sample 0: 日本の首都は、首都から約１・８キロメートル程度圏内です。そして、このエリアが日本人には、約２番目に大きな都市である理由です。
+日本が首都となる背景には、1955年に発生した北海道沖地震があります。その直後に
+sample 1: 人工知能の発展により、私たちの生活はより複雑になり、より大きな変化を遂げています。人工知能の誕生は、私たちの生活のあらゆる側面がどのように変化するか、それがどのようにして私たちの生活をどのように変えているかに焦点を当てるものです。人工知能の誕生は、私たちの人生にどのような影響を与えたのか、
+sample 2: The theory of relativity states that quantum theory defines time, which is measured by an electric field. In light-mattering, quantum theory is typically considered the most popular discipline of quantum theory, with a variety of degrees of relativity and special relativity.
+A fundamental insight is that quantum theory defines time by a
+sample 3: def fibonacci(n):
+return sum(n-1)
+
+# Find the nth term
+term1 = fibonacci(n-1)
+# Get n-th term
+term2 = fibonacci*(n-i)
+# Using Stirling's approximation
+# Stirling's approximation:
+step  2500 | loss: 3.490742 | lr 1.5000e-03 | norm: 0.1094 | dt: 8834.74ms | tok/sec: 59343.90 | mfu: 45.07%
+step  2550 | loss: 3.604938 | lr 1.5000e-03 | norm: 0.1030 | dt: 8879.31ms | tok/sec: 59046.02 | mfu: 44.85%
+step  2600 | loss: 3.427913 | lr 1.5000e-03 | norm: 0.0946 | dt: 8876.60ms | tok/sec: 59064.05 | mfu: 44.86%
+step  2650 | loss: 3.671547 | lr 1.5000e-03 | norm: 0.1019 | dt: 8877.65ms | tok/sec: 59057.04 | mfu: 44.86%
+step  2700 | loss: 3.561669 | lr 1.5000e-03 | norm: 0.1263 | dt: 8877.25ms | tok/sec: 59059.75 | mfu: 44.86%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 2750, 14.6s)
+step  2750 | loss: 3.507068 | lr 1.5000e-03 | norm: 0.0970 | dt: 8844.10ms | tok/sec: 59281.09 | mfu: 45.03%
+step  2800 | loss: 3.465038 | lr 1.5000e-03 | norm: 0.0922 | dt: 8879.07ms | tok/sec: 59047.64 | mfu: 44.85%
+step  2850 | loss: 3.496281 | lr 1.5000e-03 | norm: 0.1008 | dt: 8876.92ms | tok/sec: 59061.95 | mfu: 44.86%
+step  2900 | loss: 3.227387 | lr 1.5000e-03 | norm: 0.0965 | dt: 8877.17ms | tok/sec: 59060.25 | mfu: 44.86%
+step  2950 | loss: 3.466542 | lr 1.5000e-03 | norm: 0.1007 | dt: 8877.29ms | tok/sec: 59059.49 | mfu: 44.86%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 3000, 14.9s)
+validation loss: 3.1724
+JCommonsenseQA accuracy: acc_norm=545/1119=0.4870 | acc_sum=588/1119=0.5255
+sample 0: 日本の首都は東京です。
+首都・大阪からアクセスでき、大阪府豊中市や大阪府大阪市も近くに。
+大阪に住んでいる人は、駅前にコンビニの数が多いはず。
+大阪の中でも、地下鉄豊中駅前駅がある場所（大阪市
+sample 1: 人工知能の発展により、私たちの生活はより快適になりました。
+そして、私たちの生活はより快適になったと言えるでしょう。
+人工知能の発展により、私たちの生活はより快適になったと言えるでしょう。
+人間より賢い人間になるために、
+人工知能の発達を試してみませんか？<|endoftext|>Write a
+sample 2: The theory of relativity states that we can explain space as vector space and that space and space are isomorphic over space by non-isomorphisms in spacetime. As we saw in the previous study, this suggests that we are in a similar way with space and space are isomorphic over space
+sample 3: def fibonacci(n):
+return fib(n*n, n+1);
+
+// Deficient number
+int fibonacci(int n) {
+if (n<=0) {
+    return n-1;
+}
+
+private:
+int i;
+int fib = new int[n+1];
+int a = 0b;
+while (true) {
+
+step  3000 | loss: 3.438692 | lr 1.5000e-03 | norm: 0.0918 | dt: 8839.82ms | tok/sec: 59309.80 | mfu: 45.05%
+step  3050 | loss: 3.474049 | lr 1.5000e-03 | norm: 0.1059 | dt: 8875.77ms | tok/sec: 59069.56 | mfu: 44.87%
+step  3100 | loss: 3.394038 | lr 1.5000e-03 | norm: 0.1148 | dt: 8867.98ms | tok/sec: 59121.49 | mfu: 44.90%
+step  3150 | loss: 3.329853 | lr 1.5000e-03 | norm: 0.0880 | dt: 8875.45ms | tok/sec: 59071.73 | mfu: 44.87%
+step  3200 | loss: 3.515795 | lr 1.5000e-03 | norm: 0.1039 | dt: 8883.73ms | tok/sec: 59016.63 | mfu: 44.83%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 3250, 14.6s)
+step  3250 | loss: 3.564633 | lr 1.5000e-03 | norm: 0.0985 | dt: 8836.98ms | tok/sec: 59328.89 | mfu: 45.06%
+step  3300 | loss: 3.390864 | lr 1.5000e-03 | norm: 0.1102 | dt: 8872.93ms | tok/sec: 59088.47 | mfu: 44.88%
+step  3350 | loss: 3.347037 | lr 1.5000e-03 | norm: 0.1203 | dt: 8872.64ms | tok/sec: 59090.41 | mfu: 44.88%
+step  3400 | loss: 3.404038 | lr 1.5000e-03 | norm: 0.0991 | dt: 8871.50ms | tok/sec: 59098.02 | mfu: 44.89%
+step  3450 | loss: 3.426600 | lr 1.5000e-03 | norm: 0.1136 | dt: 8873.33ms | tok/sec: 59085.83 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 3500, 14.6s)
+validation loss: 3.1266
+JCommonsenseQA accuracy: acc_norm=528/1119=0.4718 | acc_sum=579/1119=0.5174
+sample 0: 日本の首都は、東京よりも東にある。東欧からのアクセスは少しやや低いが、首都には中国系の人が多い。また、中国系住民は日本人を全く知らない。
+日本も日本の首都には、東からのアクセスが非常に悪いと思われる
+sample 1: 人工知能の発展により、私たちの生活はより便利で快適なものになりつつあります。
+しかし、人工知能による予測と予測によって、私たちの生活はより快適なものとなりつつあります。
+今回は、人工知能による予測と予測について解説します。
+AIによる予測
+人工知能による予測は、
+私たちが
+sample 2: The theory of relativity states that in a world that is never far from any one person and that is considered to be possible according to some simple argument. The concept that relativity is one of the most fundamental concepts of theory that we have presented is that relativity is one of the most fundamental concepts of theory that we have considered to be possible
+sample 3: def fibonacci(n):
+return 1
+
+def k(n):
+return 1
+
+def fib(n, k):
+return 0
+
+fibonacci(1) = 1
+fibonacci(2) = 1
+fibonacci(n + k) = fibonacci(n + k)
+return fibonacci(n - k, n - k
+step  3500 | loss: 3.346200 | lr 1.5000e-03 | norm: 0.1071 | dt: 8830.83ms | tok/sec: 59370.19 | mfu: 45.09%
+step  3550 | loss: 3.424629 | lr 1.5000e-03 | norm: 0.0956 | dt: 8873.24ms | tok/sec: 59086.45 | mfu: 44.88%
+step  3600 | loss: 3.395026 | lr 1.5000e-03 | norm: 0.1087 | dt: 8875.74ms | tok/sec: 59069.76 | mfu: 44.87%
+step  3650 | loss: 3.357932 | lr 1.5000e-03 | norm: 0.1046 | dt: 8875.50ms | tok/sec: 59071.38 | mfu: 44.87%
+step  3700 | loss: 3.354224 | lr 1.5000e-03 | norm: 0.0969 | dt: 8878.85ms | tok/sec: 59049.11 | mfu: 44.85%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 3750, 14.7s)
+step  3750 | loss: 3.461237 | lr 1.5000e-03 | norm: 0.1073 | dt: 8839.97ms | tok/sec: 59308.81 | mfu: 45.05%
+step  3800 | loss: 3.360131 | lr 1.5000e-03 | norm: 0.0973 | dt: 8873.10ms | tok/sec: 59087.36 | mfu: 44.88%
+step  3850 | loss: 3.363306 | lr 1.5000e-03 | norm: 0.1082 | dt: 8873.11ms | tok/sec: 59087.28 | mfu: 44.88%
+step  3900 | loss: 3.328484 | lr 1.5000e-03 | norm: 0.1019 | dt: 8872.22ms | tok/sec: 59093.23 | mfu: 44.88%
+step  3950 | loss: 3.199650 | lr 1.5000e-03 | norm: 0.1033 | dt: 8868.61ms | tok/sec: 59117.30 | mfu: 44.90%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 4000, 14.7s)
+validation loss: 3.0949
+JCommonsenseQA accuracy: acc_norm=575/1119=0.5139 | acc_sum=595/1119=0.5317
+sample 0: 日本の首都は東京です。
+しかし、日本にある大きな経済圏は東京ほどではありません。
+そのため、
+日本も東京よりも経済が発展しています。
+日本の通貨は円となっています。
+したがって、日本は世界有数の景気を保ちつつ、その
+sample 1: 人工知能の発展により、私たちの生活はより便利になりました。
+そのため、私たちの生活はより便利になったと言えるでしょう。
+一方で、人工知能の開発は将来的に普及すると予想されますが、普及が進むことが予測されています。
+例えば、私たちの社会は人工知能の開発を進めていることを、2028
+sample 2: The theory of relativity states that “objects cannot physically change unless they are physically or mentally connected”. For example, in a piece of metal that changes to a color, it would change color to become different color; therefore, objects would never change unless they are physically or mentally connected.
+It is also very
+sample 3: def fibonacci(n):
+"""Compute fibonacci numbers using iterative approach with proper indexing."""
+    while n > 1:  # At start of iteration
+        x = n  # Move current element to the beginning
+        yield x
+else:  # At current step
+        x = n
+step  4000 | loss: 3.383150 | lr 1.5000e-03 | norm: 0.1093 | dt: 8842.33ms | tok/sec: 59292.94 | mfu: 45.04%
+step  4050 | loss: 3.221626 | lr 1.5000e-03 | norm: 0.1040 | dt: 8888.69ms | tok/sec: 58983.75 | mfu: 44.80%
+step  4100 | loss: 3.349807 | lr 1.5000e-03 | norm: 0.1008 | dt: 8884.20ms | tok/sec: 59013.50 | mfu: 44.82%
+step  4150 | loss: 3.379135 | lr 1.5000e-03 | norm: 0.1278 | dt: 8881.64ms | tok/sec: 59030.55 | mfu: 44.84%
+step  4200 | loss: 3.316895 | lr 1.5000e-03 | norm: 0.0976 | dt: 8889.55ms | tok/sec: 58978.02 | mfu: 44.80%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 4250, 14.7s)
+step  4250 | loss: 3.356851 | lr 1.5000e-03 | norm: 0.0940 | dt: 8851.77ms | tok/sec: 59229.74 | mfu: 44.99%
+step  4300 | loss: 3.317419 | lr 1.5000e-03 | norm: 0.1007 | dt: 8887.00ms | tok/sec: 58994.94 | mfu: 44.81%
+step  4350 | loss: 3.200979 | lr 1.5000e-03 | norm: 0.1079 | dt: 8883.92ms | tok/sec: 59015.37 | mfu: 44.82%
+step  4400 | loss: 3.457125 | lr 1.5000e-03 | norm: 0.1090 | dt: 8885.67ms | tok/sec: 59003.75 | mfu: 44.82%
+step  4450 | loss: 3.300769 | lr 1.5000e-03 | norm: 0.1065 | dt: 8884.41ms | tok/sec: 59012.17 | mfu: 44.82%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 4500, 14.7s)
+validation loss: 3.0540
+JCommonsenseQA accuracy: acc_norm=557/1119=0.4978 | acc_sum=605/1119=0.5407
+sample 0: 日本の首都は東京です。
+日本の首都が東京でもあまり知られていないせいか、東京に出てすぐに東京ディズニーランドから東京に行ってきます。
+ディズニーランドは東京ディズニーランドよりも新しいアトラクションを体験できるアトラクションが人気ですので、日本の都内を見て回ると東京ディズニーランドより
+sample 1: 人工知能の発展により、私たちの生活は大きく変わろうとしています。
+現在、私たちの仕事や生活はどう大きく変わりつつあります。
+私たち人間は、その影響力や多様性を取り入れることが難しいため、人工知能（AI）やIoT、ビッグデータなど、新しいものを取り入れることが難くなって
+sample 2: The theory of relativity states that relativistic trajectories don't exist without a unique reference frame. If you can imagine that the world doesn't exist, then it's impossible to define a physical frame that doesn't exist. In practice, you often end up thinking that space and time are arbitrary and inconsistent. But that doesn't
+sample 3: def fibonacci(n):
+n = fibonacci(0)
+# fib(0) = 0, 1
+fib_1 = 0, 1
+for i in range(2, n+1):
+fib_2 = fib_1 + fib_1 + 2*i
+return fib_2
+
+def fibonacci_square(n):
+return
+step  4500 | loss: 3.400509 | lr 1.5000e-03 | norm: 0.1143 | dt: 8829.04ms | tok/sec: 59382.23 | mfu: 45.10%
+step  4550 | loss: 3.295269 | lr 1.5000e-03 | norm: 7.2006 | dt: 8875.66ms | tok/sec: 59070.29 | mfu: 44.87%
+step  4600 | loss: 3.312726 | lr 1.5000e-03 | norm: 0.0990 | dt: 8877.85ms | tok/sec: 59055.75 | mfu: 44.85%
+step  4650 | loss: 3.323564 | lr 1.5000e-03 | norm: 0.1005 | dt: 8873.29ms | tok/sec: 59086.07 | mfu: 44.88%
+step  4700 | loss: 3.262662 | lr 1.5000e-03 | norm: 0.1146 | dt: 8876.35ms | tok/sec: 59065.71 | mfu: 44.86%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 4750, 14.7s)
+step  4750 | loss: 3.318964 | lr 1.5000e-03 | norm: 0.1148 | dt: 8841.99ms | tok/sec: 59295.24 | mfu: 45.04%
+step  4800 | loss: 3.255894 | lr 1.5000e-03 | norm: 0.0985 | dt: 8867.36ms | tok/sec: 59125.60 | mfu: 44.91%
+step  4850 | loss: 3.300587 | lr 1.5000e-03 | norm: 0.1016 | dt: 8866.27ms | tok/sec: 59132.85 | mfu: 44.91%
+step  4900 | loss: 3.330839 | lr 1.5000e-03 | norm: 0.1091 | dt: 8871.20ms | tok/sec: 59100.03 | mfu: 44.89%
+step  4950 | loss: 3.341012 | lr 1.5000e-03 | norm: 0.1073 | dt: 8873.94ms | tok/sec: 59081.78 | mfu: 44.87%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 5000, 14.7s)
+validation loss: 3.0337
+JCommonsenseQA accuracy: acc_norm=578/1119=0.5165 | acc_sum=612/1119=0.5469
+sample 0: 日本の首都は東京です。
+首都には多くの観光地がありますが、その中でも一番有名な駅はこちらを訪れます。
+JR中央線や東急線などの大きな駅です。
+首都への行き方は駅ホームで検索。
+駅から東京へ向かいます。
+sample 1: 人工知能の発展により、私たちの生活はより便利で便利になりました。 しかし、そのような状況で、よりスマートになり、より速く、より正確に物事を行うことができます。 あなたは人工知能の一部になりたい可能性があります、しかし、あなたの人生を変える可能性があります。 あなたの人生を変えるのに役立ちたい場合は、
+sample 2: The theory of relativity states that an object has three forces and a third one, depending on which one arose. The most common example involves projecting the Earth and planets in space on its surface. Gravity plays a role, and though the theory of relativity is still a bit vague, there’s reason
+sample 3: def fibonacci(n):
+
+        def isib(n):
+            return 1 if n == 0
+
+        def next(k):
+            if n % 2 == 0:
+                n = n // 2
+            t1 = 0
+            t2 = n - 1
+            while t1 <= t2.hasin(t1)
+step  5000 | loss: 3.279855 | lr 1.5000e-03 | norm: 0.0922 | dt: 8837.57ms | tok/sec: 59324.91 | mfu: 45.06%
+step  5050 | loss: 3.247770 | lr 1.5000e-03 | norm: 0.1083 | dt: 8880.21ms | tok/sec: 59040.07 | mfu: 44.84%
+step  5100 | loss: 3.229304 | lr 1.5000e-03 | norm: 0.1063 | dt: 8879.63ms | tok/sec: 59043.92 | mfu: 44.85%
+step  5150 | loss: 3.186024 | lr 1.5000e-03 | norm: 0.1020 | dt: 8876.01ms | tok/sec: 59067.98 | mfu: 44.86%
+step  5200 | loss: 3.234837 | lr 1.5000e-03 | norm: 0.1091 | dt: 8878.10ms | tok/sec: 59054.04 | mfu: 44.85%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 5250, 14.6s)
+step  5250 | loss: 3.375630 | lr 1.5000e-03 | norm: 0.1014 | dt: 8846.64ms | tok/sec: 59264.07 | mfu: 45.01%
+step  5300 | loss: 3.414527 | lr 1.5000e-03 | norm: 0.1152 | dt: 8882.24ms | tok/sec: 59026.58 | mfu: 44.83%
+step  5350 | loss: 3.302963 | lr 1.5000e-03 | norm: 0.0992 | dt: 8884.16ms | tok/sec: 59013.80 | mfu: 44.82%
+step  5400 | loss: 3.327929 | lr 1.5000e-03 | norm: 0.1066 | dt: 8885.89ms | tok/sec: 59002.31 | mfu: 44.81%
+step  5450 | loss: 3.353002 | lr 1.5000e-03 | norm: 0.1012 | dt: 8886.33ms | tok/sec: 58999.37 | mfu: 44.81%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 5500, 14.7s)
+validation loss: 3.0072
+JCommonsenseQA accuracy: acc_norm=587/1119=0.5246 | acc_sum=624/1119=0.5576
+sample 0: 日本の首都は東京です。
+日本の首都には都がありません。
+そんな首都東京に首都が東京しかありません。
+東京都は都を東京にします。
+首都に東京が建てられます。
+都を東京から東京に移転します。
+さらにその
+sample 1: 人工知能の発展により、私たちの生活はより多様化しています。また、人工知能は社会や人々の生活のさまざまな側面に影響を及ぼしています。例えば、以下のようなものがあります。
+- コンピュータの処理中に起こる動作は人間が機械を認識するのと同じです。この処理は人間にとって極めて危険な
+sample 2: The theory of relativity states that general relativity cannot be observed in inertial reference frames.
+
+According to Lorentz theory, these frames are not always inertial and cannot be accurately described by reference frames in simple harmonic motion. In simple harmonic motion, the motion of the external body is described as a harmonic motion
+sample 3: def fibonacci(n):
+"""
+# Initialize and return a Fibonacci-like object with test cases
+a = [1,3,5,1,7]  # Expected sum in fibonacci
+b = [-1,1,0,1]
+
+# Test 1: fibonacci(2)
+b
+step  5500 | loss: 3.339314 | lr 1.5000e-03 | norm: 0.1073 | dt: 8832.15ms | tok/sec: 59361.34 | mfu: 45.09%
+step  5550 | loss: 3.199574 | lr 1.5000e-03 | norm: 0.1118 | dt: 8873.68ms | tok/sec: 59083.50 | mfu: 44.88%
+step  5600 | loss: 3.409475 | lr 1.5000e-03 | norm: 0.1931 | dt: 8867.90ms | tok/sec: 59122.01 | mfu: 44.91%
+step  5650 | loss: 3.418719 | lr 1.5000e-03 | norm: 0.1111 | dt: 8873.54ms | tok/sec: 59084.45 | mfu: 44.88%
+step  5700 | loss: 3.225526 | lr 1.5000e-03 | norm: 0.1039 | dt: 8869.68ms | tok/sec: 59110.15 | mfu: 44.90%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 5750, 14.6s)
+step  5750 | loss: 3.152863 | lr 1.5000e-03 | norm: 0.0978 | dt: 8839.82ms | tok/sec: 59309.81 | mfu: 45.05%
+step  5800 | loss: 3.310183 | lr 1.5000e-03 | norm: 0.1018 | dt: 8877.19ms | tok/sec: 59060.15 | mfu: 44.86%
+step  5850 | loss: 3.297134 | lr 1.5000e-03 | norm: 0.1100 | dt: 8878.48ms | tok/sec: 59051.54 | mfu: 44.85%
+step  5900 | loss: 3.268770 | lr 1.5000e-03 | norm: 0.1275 | dt: 8874.66ms | tok/sec: 59076.98 | mfu: 44.87%
+step  5950 | loss: 3.203272 | lr 1.5000e-03 | norm: 0.1286 | dt: 8872.14ms | tok/sec: 59093.78 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 6000, 14.6s)
+validation loss: 2.9976
+JCommonsenseQA accuracy: acc_norm=590/1119=0.5273 | acc_sum=629/1119=0.5621
+sample 0: 日本の首都は東京。東京都は東京都。埼玉県は埼玉県。
+そんな埼玉が住むのは埼玉で、さいたまは埼玉。埼玉県は埼玉県、埼玉県は埼玉。埼玉は埼玉、埼玉は埼玉。埼玉県はさいたまから東京へ向かう日本最古の
+sample 1: 人工知能の発展により、私たちの生活はより豊かになり、多くの分野において、人工知能がより大きな成果を生み出すようになるでしょう。
+人工知能の分野には、AIを活用した様々なテクノロジーが存在します。以下はそのうちの一例です。
+AIを活用したデジタルアイデンティティの開発
+Amazon
+sample 2: The theory of relativity states that energy can not escape but is free to escape the speed of light.
+The reason for this is that energy cannot be produced unless it has energy. This is why the speed of light is a major constraint of quantum physics. The speed of light is most likely to be faster than light in vacuum as it
+sample 3: def fibonacci(n):
+     * Base cases: if n is 1 or n = 2, return 1
+     * Base cases: if n is 3 or n = 5, return 5
+     */
+    if (n <= 1 || n == 2) {
+        return 1;
+    }
+
+    let a = 1, b = 1;
+
+    for (let
+step  6000 | loss: 3.159933 | lr 1.5000e-03 | norm: 0.1048 | dt: 8834.58ms | tok/sec: 59344.96 | mfu: 45.07%
+step  6050 | loss: 3.123904 | lr 1.5000e-03 | norm: 0.1196 | dt: 8873.05ms | tok/sec: 59087.67 | mfu: 44.88%
+step  6100 | loss: 3.204716 | lr 1.5000e-03 | norm: 0.1017 | dt: 8881.85ms | tok/sec: 59029.14 | mfu: 44.83%
+step  6150 | loss: 3.296963 | lr 1.5000e-03 | norm: 0.0932 | dt: 8882.38ms | tok/sec: 59025.62 | mfu: 44.83%
+step  6200 | loss: 3.250521 | lr 1.5000e-03 | norm: 0.1112 | dt: 8891.10ms | tok/sec: 58967.72 | mfu: 44.79%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 6250, 14.7s)
+step  6250 | loss: 3.137349 | lr 1.5000e-03 | norm: 0.1101 | dt: 8853.64ms | tok/sec: 59217.20 | mfu: 44.98%
+step  6300 | loss: 3.199847 | lr 1.5000e-03 | norm: 0.0902 | dt: 8875.39ms | tok/sec: 59072.08 | mfu: 44.87%
+step  6350 | loss: 3.199199 | lr 1.5000e-03 | norm: 0.1213 | dt: 8875.30ms | tok/sec: 59072.73 | mfu: 44.87%
+step  6400 | loss: 3.189345 | lr 1.5000e-03 | norm: 0.1009 | dt: 8880.15ms | tok/sec: 59040.44 | mfu: 44.84%
+step  6450 | loss: 3.239085 | lr 1.5000e-03 | norm: 0.1099 | dt: 8879.73ms | tok/sec: 59043.25 | mfu: 44.85%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 6500, 14.7s)
+validation loss: 2.9744
+JCommonsenseQA accuracy: acc_norm=587/1119=0.5246 | acc_sum=625/1119=0.5585
+sample 0: 日本の首都は、東京（東京）、大阪（大阪）、名古屋（名古屋）、ニューヨーク（ニューヨーク）、福岡（福岡）。この4ヶ所の大都市を一つの大都市として認識していることが、首都の情報管理の手法の特徴といえるかもしれません。
+首都情報管理の事例
+sample 1: 人工知能の発展により、私たちの生活はより便利で快適になりました。しかし、人工知能の学習と理解がさらに進むと、私たちの生活はより安全であり、より安全であることを確認する必要があります。
+人工知能 – 科学
+人工知能の進歩と進歩は、私たちの生活を快適にし、私たちの経済
+sample 2: The theory of relativity states that light travels with infinite speed and has infinite acceleration. It is the force causing light (photons) to traverse light with infinite speed and accelerates at near speed and at moderate speed. The notion of relativity can be put into perspective of the general relativity
+sample 3: def fibonacci(n):
+#     """Calculate Fibonacci sequence up to a given number."""
+#     fib = [0, 1]  # Store 0 for demonstration
+#     fib[1:] = fib + [-1]  # Generate unlimited Fibonacci sequence
+#     returnfib
+<|endoftext|>「あなたの
+step  6500 | loss: 3.270504 | lr 1.5000e-03 | norm: 0.1041 | dt: 8829.36ms | tok/sec: 59380.06 | mfu: 45.10%
+step  6550 | loss: 3.115343 | lr 1.5000e-03 | norm: 0.1062 | dt: 8873.54ms | tok/sec: 59084.42 | mfu: 44.88%
+step  6600 | loss: 3.257628 | lr 1.5000e-03 | norm: 0.1096 | dt: 8880.05ms | tok/sec: 59041.13 | mfu: 44.84%
+step  6650 | loss: 3.170276 | lr 1.5000e-03 | norm: 0.1049 | dt: 8876.93ms | tok/sec: 59061.84 | mfu: 44.86%
+step  6700 | loss: 3.247674 | lr 1.5000e-03 | norm: 0.1105 | dt: 8880.16ms | tok/sec: 59040.37 | mfu: 44.84%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 6750, 14.6s)
+step  6750 | loss: 3.351662 | lr 1.5000e-03 | norm: 0.1084 | dt: 8844.14ms | tok/sec: 59280.84 | mfu: 45.03%
+step  6800 | loss: 3.185344 | lr 1.5000e-03 | norm: 0.1204 | dt: 8866.94ms | tok/sec: 59128.40 | mfu: 44.91%
+step  6850 | loss: 3.234663 | lr 1.5000e-03 | norm: 0.0953 | dt: 8875.00ms | tok/sec: 59074.70 | mfu: 44.87%
+step  6900 | loss: 3.094515 | lr 1.5000e-03 | norm: 0.0918 | dt: 8872.43ms | tok/sec: 59091.79 | mfu: 44.88%
+step  6950 | loss: 3.198160 | lr 1.5000e-03 | norm: 0.1129 | dt: 8871.66ms | tok/sec: 59096.93 | mfu: 44.89%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 7000, 14.6s)
+validation loss: 2.9669
+JCommonsenseQA accuracy: acc_norm=576/1119=0.5147 | acc_sum=624/1119=0.5576
+sample 0: 日本の首都は、世界各国の首都に比べてはるかに少なく、そして、これらの首都から都市に至る道が世界規模での人口増加が期待されている都市と比べるとはるかに劣っています。
+日本のような都市部と郊外の両方で、都市と人口の均衡
+sample 1: 人工知能の発展により、私たちの生活は大きく変わりました。
+そんな生活において、人工知能はどのように活かすことが出来るのでしょうか？
+人工知能の種類とメリット
+人工知能と言っても種類がたくさんあります。また、どの種類があるのか分からない方も多いのではないでしょうか。
+ここでは、人工知能（AI）の種類
+sample 2: The theory of relativity states that relativity relates the acceleration and momentum of reference and time with the relative velocity. However, the distinction between "velocity" and "acceleration" is difficult to understand; that is the relative motion between the reference and time, only relative to the reference frame. Rel
+sample 3: def fibonacci(n):
+        if n < 2:
+                    return n
+            else:
+                return fibonacci(n-1) + fibonacci(n-2)
+
+# Calculate f(5)
+exact = fibonacci(5)
+
+# Compute f(8)
+recording = fibonacci(
+step  7000 | loss: 3.243055 | lr 1.5000e-03 | norm: 0.1010 | dt: 8831.33ms | tok/sec: 59366.81 | mfu: 45.09%
+using device: cuda
+total desired batch size: 524288
+=> calculated gradient accumulation steps: 16
+found 101 shards for split train
+validation: 163,840 tokens (80 sequences of 2048) from the start of the val split
+vocab size: 267818 (padded to 267904), eot id: 267817
+parameters: total=582,668,288 (582.67M) | body=308,334,592 (308.33M) | emb=274,333,696 (274.33M)
+estimated FLOPs/token: 3.798G | peak BF16: 500.0 TFLOPS/GPU
+num decayed parameter tensors: 97, with 582,615,040 parameters
+num non-decayed parameter tensors: 97, with 53,248 parameters
+using fused AdamW: True
+resumed from /home/wayokan/ktlm-log/ckpt_latest.pt at step 7000
+/usr/local/lib/python3.12/dist-packages/torch/nn/functional.py:2920: UserWarning: Mismatch dtype between input and weight: input dtype = c10::BFloat16, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+validation loss: 2.9669
+JCommonsenseQA accuracy: acc_norm=576/1119=0.5147 | acc_sum=624/1119=0.5576
+sample 0: 日本の首都は、世界各国の首都に比べてはるかに少なく、そして、これらの首都から都市に至る道が世界規模での人口増加が期待されている都市と比べるとはるかに劣っています。
+日本のような都市部と郊外の両方で、都市と人口の均衡
+sample 1: 人工知能の発展により、私たちの生活は大きく変わりました。
+そんな生活において、人工知能はどのように活かすことが出来るのでしょうか？
+人工知能の種類とメリット
+人工知能と言っても種類がたくさんあります。また、どの種類があるのか分からない方も多いのではないでしょうか。
+ここでは、人工知能（AI）の種類
+sample 2: The theory of relativity states that relativity relates the acceleration and momentum of reference and time with the relative velocity. However, the distinction between "velocity" and "acceleration" is difficult to understand; that is the relative motion between the reference and time, only relative to the reference frame. Rel
+sample 3: def fibonacci(n):
+        if n < 2:
+                    return n
+            else:
+                return fibonacci(n-1) + fibonacci(n-2)
+
+# Calculate f(5)
+exact = fibonacci(5)
+
+# Compute f(8)
+recording = fibonacci(
+step  7000 | loss: 3.243025 | lr 1.5000e-03 | norm: 0.1010 | dt: 35971.58ms | tok/sec: 14575.06 | mfu: 11.07%
+step  7050 | loss: 3.234094 | lr 1.5000e-03 | norm: 0.0953 | dt: 8866.76ms | tok/sec: 59129.60 | mfu: 44.91%
+step  7100 | loss: 3.209796 | lr 1.5000e-03 | norm: 0.1018 | dt: 8866.81ms | tok/sec: 59129.28 | mfu: 44.91%
+step  7150 | loss: 3.280551 | lr 1.5000e-03 | norm: 0.1002 | dt: 8866.58ms | tok/sec: 59130.79 | mfu: 44.91%
+step  7200 | loss: 3.269238 | lr 1.5000e-03 | norm: 0.0980 | dt: 8873.55ms | tok/sec: 59084.35 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 7250, 14.6s)
+step  7250 | loss: 3.137641 | lr 1.5000e-03 | norm: 0.1187 | dt: 8837.42ms | tok/sec: 59325.92 | mfu: 45.06%
+step  7300 | loss: 3.230296 | lr 1.5000e-03 | norm: 0.1061 | dt: 8873.40ms | tok/sec: 59085.35 | mfu: 44.88%
+step  7350 | loss: 3.257337 | lr 1.5000e-03 | norm: 0.1260 | dt: 8867.26ms | tok/sec: 59126.30 | mfu: 44.91%
+step  7400 | loss: 3.113949 | lr 1.5000e-03 | norm: 0.0999 | dt: 8866.53ms | tok/sec: 59131.14 | mfu: 44.91%
+step  7450 | loss: 3.185689 | lr 1.5000e-03 | norm: 0.1014 | dt: 8866.99ms | tok/sec: 59128.10 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 7500, 14.7s)
+validation loss: 2.9559
+JCommonsenseQA accuracy: acc_norm=593/1119=0.5299 | acc_sum=626/1119=0.5594
+sample 0: 日本の首都は東京ですが、その東京とは別の大都市というだけで、とても広い範囲に影響を与えています。
+日本以外の国に住む外国人に対して、都市ごとに様々な制限を設けるのは、なかなか難しい。
+例えば東京でも大都市であれば、都会よりも治安に
+sample 1: 人工知能の発展により、私たちの生活はより便利でより便利になることが期待されています。
+特に、人間の生活に直接影響を与えるようなものではありませんが、その人の価値観や生活の特性などを、より正確に捉えられることが重要になっています。
+また、人工知能を活用することで新たな技術の発展も目指
+sample 2: The theory of relativity states that our mental ability of information and consciousness is greatly limited by the ability to view and grasp information. For human beings the theory of relativity suggests that our mental ability is based on knowledge; therefore, we need to be conscious about our mental ability. Additionally, our mental capacity to 
+sample 3: def fibonacci(n):
+return n
+fib_number = 0
+for i in range(3, 5):
+fib_number = fibonacci(i+1)
+return fib_number == n
+def harmonic_number_accumulator(i):
+return fib_number * fib_number
+
+def fibonacci_number(n):
+for i in range
+step  7500 | loss: 3.136480 | lr 1.5000e-03 | norm: 0.0991 | dt: 8828.32ms | tok/sec: 59387.06 | mfu: 45.11%
+step  7550 | loss: 3.254241 | lr 1.5000e-03 | norm: 0.1086 | dt: 8869.51ms | tok/sec: 59111.26 | mfu: 44.90%
+step  7600 | loss: 3.261711 | lr 1.5000e-03 | norm: 0.1426 | dt: 8869.86ms | tok/sec: 59108.95 | mfu: 44.90%
+step  7650 | loss: 3.117262 | lr 1.5000e-03 | norm: 0.0940 | dt: 8867.90ms | tok/sec: 59121.99 | mfu: 44.91%
+step  7700 | loss: 3.106862 | lr 1.5000e-03 | norm: 0.1039 | dt: 8873.29ms | tok/sec: 59086.11 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 7750, 14.6s)
+step  7750 | loss: 3.181807 | lr 1.5000e-03 | norm: 0.1178 | dt: 8841.95ms | tok/sec: 59295.51 | mfu: 45.04%
+step  7800 | loss: 3.283755 | lr 1.5000e-03 | norm: 0.1049 | dt: 8867.82ms | tok/sec: 59122.55 | mfu: 44.91%
+step  7850 | loss: 3.304356 | lr 1.5000e-03 | norm: 0.0951 | dt: 8873.14ms | tok/sec: 59087.12 | mfu: 44.88%
+step  7900 | loss: 3.206208 | lr 1.5000e-03 | norm: 0.1194 | dt: 8875.32ms | tok/sec: 59072.54 | mfu: 44.87%
+step  7950 | loss: 3.233845 | lr 1.5000e-03 | norm: 0.1182 | dt: 8875.70ms | tok/sec: 59070.08 | mfu: 44.87%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 8000, 14.7s)
+validation loss: 2.9311
+JCommonsenseQA accuracy: acc_norm=597/1119=0.5335 | acc_sum=645/1119=0.5764
+sample 0: 日本の首都は東京、関西、名古屋、広島、東京、京都、福岡にある。首都は福岡だ。東京、京都、広島、大阪、名古屋、札幌に首都がある。東京、福岡、札幌で都市計画は決まっていて、それが東京の
+sample 1: 人工知能の発展により、私たちの生活はより便利で快適になっています。しかし、人工知能の開発にはいくつかの課題も伴います。
+人工知能の開発が進むにつれて、さまざまなタスクやプロジェクトが発生します。しかし、それらの課題や問題を理解することは、人工知能の発展について詳しく理解するための不可欠
+sample 2: The theory of relativity states that nothing is made before anything which is made of matter. It does not mean, that matter should never be explained away with certainty. It does not mean, that matter is but an exquisite object which, as it is known, cannot be obtained by any means other than by in
+sample 3: def fibonacci(n):
+h = (n * 2)
+if h >= 1 then:
+return h
+return h
+if h > 1 then:
+return fib(h-1)
+return fib(0)
+if h < 2 then:
+return fib(h-2)
+return fib(1) + fib(-
+step  8000 | loss: 3.075931 | lr 1.5000e-03 | norm: 0.0978 | dt: 8829.21ms | tok/sec: 59381.08 | mfu: 45.10%
+step  8050 | loss: 3.164154 | lr 1.5000e-03 | norm: 0.1109 | dt: 8873.07ms | tok/sec: 59087.54 | mfu: 44.88%
+step  8100 | loss: 3.198635 | lr 1.5000e-03 | norm: 0.1259 | dt: 8866.97ms | tok/sec: 59128.18 | mfu: 44.91%
+step  8150 | loss: 3.228979 | lr 1.5000e-03 | norm: 0.0927 | dt: 8872.48ms | tok/sec: 59091.47 | mfu: 44.88%
+step  8200 | loss: 3.223780 | lr 1.5000e-03 | norm: 0.1171 | dt: 8867.22ms | tok/sec: 59126.55 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 8250, 14.6s)
+step  8250 | loss: 3.103242 | lr 1.5000e-03 | norm: 0.1165 | dt: 8827.62ms | tok/sec: 59391.75 | mfu: 45.11%
+step  8300 | loss: 3.216589 | lr 1.5000e-03 | norm: 0.1440 | dt: 8866.58ms | tok/sec: 59130.78 | mfu: 44.91%
+step  8350 | loss: 3.270393 | lr 1.5000e-03 | norm: 0.1434 | dt: 8866.48ms | tok/sec: 59131.47 | mfu: 44.91%
+step  8400 | loss: 3.174503 | lr 1.5000e-03 | norm: 0.1123 | dt: 8866.74ms | tok/sec: 59129.75 | mfu: 44.91%
+step  8450 | loss: 3.132956 | lr 1.5000e-03 | norm: 0.1141 | dt: 8866.60ms | tok/sec: 59130.68 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 8500, 14.7s)
+validation loss: 2.9193
+JCommonsenseQA accuracy: acc_norm=624/1119=0.5576 | acc_sum=638/1119=0.5702
+sample 0: 日本の首都は、東京。
+その首都である「 の 都 と で と は を は と 都 都 都 都 都 都 都 都 都 都 都
+sample 1: 人工知能の発展により、私たちの生活はより便利に、より快適になっています。
+しかし、AIには、人間に例えると、以下の4つの領域があります。
+- 認知機能の進化
+- 学習効率化
+- 学習過程の効率化
+- 学習過程のデータ処理
+認知機能の
+sample 2: The theory of relativity states that matter is a quantum state which can be understood in two dimensional space, represented by a particle that moves in one direction at a speed of light with reference to the speed of light itself. The speed of light, which arises naturally from the fact that matter is moving along a light path, is independent of the speed of
+sample 3: def fibonacci(n):
+
+def fib(n):
+
+def fib(n, i):
+    if n == 0 or i == 0) {
+        return 1;
+    elif n == 1 or i == 1) {
+        return 1;
+    elseif ((n-1) % 2 == 0 || (n-1) == 1) {
+        return 1;
+    } else {
+        return fib(n
+step  8500 | loss: 3.173465 | lr 1.5000e-03 | norm: 0.1041 | dt: 8822.03ms | tok/sec: 59429.37 | mfu: 45.14%
+step  8550 | loss: 3.251179 | lr 1.5000e-03 | norm: 0.1027 | dt: 8866.75ms | tok/sec: 59129.68 | mfu: 44.91%
+step  8600 | loss: 3.334678 | lr 1.5000e-03 | norm: 0.1269 | dt: 8867.47ms | tok/sec: 59124.88 | mfu: 44.91%
+step  8650 | loss: 3.130589 | lr 1.5000e-03 | norm: 0.0998 | dt: 8874.18ms | tok/sec: 59080.16 | mfu: 44.87%
+step  8700 | loss: 3.252290 | lr 1.5000e-03 | norm: 0.1097 | dt: 8872.98ms | tok/sec: 59088.14 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 8750, 14.7s)
+step  8750 | loss: 3.142482 | lr 1.5000e-03 | norm: 0.1210 | dt: 8839.51ms | tok/sec: 59311.89 | mfu: 45.05%
+step  8800 | loss: 3.310448 | lr 1.5000e-03 | norm: 0.1243 | dt: 8871.33ms | tok/sec: 59099.14 | mfu: 44.89%
+step  8850 | loss: 3.222267 | lr 1.5000e-03 | norm: 0.0993 | dt: 8878.65ms | tok/sec: 59050.44 | mfu: 44.85%
+step  8900 | loss: 3.203560 | lr 1.5000e-03 | norm: 0.1206 | dt: 8866.63ms | tok/sec: 59130.45 | mfu: 44.91%
+step  8950 | loss: 3.131260 | lr 1.5000e-03 | norm: 0.0999 | dt: 8872.69ms | tok/sec: 59090.10 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 9000, 14.9s)
+validation loss: 2.9170
+JCommonsenseQA accuracy: acc_norm=610/1119=0.5451 | acc_sum=629/1119=0.5621
+sample 0: 日本の首都は、東京ほどではないにしても、多くの地域で集中しています。
+特に関西圏の大阪は、東京都や京都府と比べると圧倒的に人口が少ない地域です。
+そんな都心と関西圏の交通には、以下のような共通点があるのです。
+- 東京、京都の
+sample 1: 人工知能の発展により、私たちの生活はより豊かになり、さらに、人工知能は私たちの社会のあらゆる場所に革命的な影響を及ぼす可能性があります。
+人工知能（AI）は、自然を活用したり、AIによって作成されたさまざまなシステムを使用して仕事を自動化したり、予測したり、問題を解決したりする可能性があります。
+sample 2: The theory of relativity states that, in the sense of a classical theory of physics, where matter and energy are related by the equation $$\sqrt{\mu _{\mathrm{C}}} = \frac{GM}{8}s^2 - \mu _{\mathrm{E}}s^2$$, the relation $$\mu
+sample 3: def fibonacci(n):
+"""
+This program simulates the Fibonacci sequence using dynamic programming with memoization.
+
+The Fibonacci sequence is defined as follows:
+- fib(0) = 0
+- fib(1) = 1
+- fib(n) = fib(n-1) + fib(n-2) for n > 1
+step  9000 | loss: 3.128841 | lr 1.5000e-03 | norm: 0.1027 | dt: 8833.88ms | tok/sec: 59349.72 | mfu: 45.08%
+step  9050 | loss: 3.158144 | lr 1.5000e-03 | norm: 0.1121 | dt: 8869.35ms | tok/sec: 59112.36 | mfu: 44.90%
+step  9100 | loss: 3.148108 | lr 1.5000e-03 | norm: 0.1157 | dt: 8873.18ms | tok/sec: 59086.82 | mfu: 44.88%
+step  9150 | loss: 3.198994 | lr 1.5000e-03 | norm: 0.1013 | dt: 8877.13ms | tok/sec: 59060.52 | mfu: 44.86%
+step  9200 | loss: 3.162616 | lr 1.5000e-03 | norm: 0.1165 | dt: 8872.80ms | tok/sec: 59089.38 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 9250, 14.7s)
+step  9250 | loss: 3.105745 | lr 1.5000e-03 | norm: 0.1160 | dt: 8834.78ms | tok/sec: 59343.64 | mfu: 45.07%
+step  9300 | loss: 3.000447 | lr 1.5000e-03 | norm: 0.0997 | dt: 8866.24ms | tok/sec: 59133.09 | mfu: 44.91%
+step  9350 | loss: 3.193491 | lr 1.5000e-03 | norm: 0.1264 | dt: 8866.51ms | tok/sec: 59131.30 | mfu: 44.91%
+step  9400 | loss: 3.224289 | lr 1.5000e-03 | norm: 0.1055 | dt: 8866.85ms | tok/sec: 59129.01 | mfu: 44.91%
+step  9450 | loss: 3.175457 | lr 1.5000e-03 | norm: 0.1412 | dt: 8866.39ms | tok/sec: 59132.06 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 9500, 14.6s)
+validation loss: 2.9213
+JCommonsenseQA accuracy: acc_norm=620/1119=0.5541 | acc_sum=660/1119=0.5898
+sample 0: 日本の首都は東京です。
+首都と言ってもその国ごとの決まりがあり、その国ではだいたいどのくらいの首都がどこの国の首都なのか。
+その国ごとに首都が決まるというのは、かなり珍しいことかもしれません。
+しかし、日本の首都は東京であり、この
+sample 1: 人工知能の発展により、私たちの生活はより便利で快適になり、人々がより安全に健康にアクセスできるようになります。この便利な生活がより快適になるにつれて、より価値のあるものが求められることも増えています。
+人工知能を導入して成功するための秘訣
+1. 利点
+人工知能の導入により、人間では実現できず
+sample 2: The theory of relativity states that there is no such fundamental concept of general theory which can support it.
+What is a theory of relativity?
+A theoretical explanation of gravity in the inertial frame of reference can be obtained by defining a fundamental concept of general theory which can support it.
+The theory of general relativity
+sample 3: def fibonacci(n):
+  """Compute nth Fibonacci number."""
+    a, b = 0, 1
+    for _ in range(2, n + 1):
+    a, b = b, a + b
+    return b
+
+# This implementation will compute 6202, which is a Fibonacci number.
+def fib_iterative(n, memo
+step  9500 | loss: 3.131384 | lr 1.5000e-03 | norm: 0.1118 | dt: 8832.33ms | tok/sec: 59360.09 | mfu: 45.09%
+step  9550 | loss: 3.237261 | lr 1.5000e-03 | norm: 0.1055 | dt: 8872.93ms | tok/sec: 59088.47 | mfu: 44.88%
+step  9600 | loss: 3.096238 | lr 1.5000e-03 | norm: 0.1099 | dt: 8872.73ms | tok/sec: 59089.84 | mfu: 44.88%
+step  9650 | loss: 3.200751 | lr 1.5000e-03 | norm: 0.1109 | dt: 8884.95ms | tok/sec: 59008.54 | mfu: 44.82%
+step  9700 | loss: 3.046283 | lr 1.5000e-03 | norm: 0.1070 | dt: 8877.42ms | tok/sec: 59058.59 | mfu: 44.86%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 9750, 14.6s)
+step  9750 | loss: 3.201483 | lr 1.5000e-03 | norm: 0.1114 | dt: 8840.85ms | tok/sec: 59302.93 | mfu: 45.04%
+step  9800 | loss: 3.092621 | lr 1.5000e-03 | norm: 0.1550 | dt: 8872.15ms | tok/sec: 59093.70 | mfu: 44.88%
+step  9850 | loss: 3.160353 | lr 1.5000e-03 | norm: 0.1014 | dt: 8869.72ms | tok/sec: 59109.87 | mfu: 44.90%
+step  9900 | loss: 3.193782 | lr 1.5000e-03 | norm: 0.1073 | dt: 8873.26ms | tok/sec: 59086.30 | mfu: 44.88%
+step  9950 | loss: 3.257967 | lr 1.5000e-03 | norm: 0.0942 | dt: 8878.43ms | tok/sec: 59051.86 | mfu: 44.85%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 10000, 14.6s)
+validation loss: 2.9060
+JCommonsenseQA accuracy: acc_norm=612/1119=0.5469 | acc_sum=653/1119=0.5836
+sample 0: 日本の首都は、東京である。東京は世界都市の100位で、世界で4番目の規模を誇り、日本のトップレベルの観光、文化遺産の宝庫である。東京、日本の間には運河があり、世界第二位の経済、文化の都市として日本の発展に資することを
+sample 1: 人工知能の発展により、私たちの生活はより便利になり、より安全になります。
+一方、インターネットには人工知能の技術が搭載されており、コンピューターは、より優れた性能を実現します。
+人工知能の技術やサービスを、人工知能を活用し、安価に提供することで、より簡単に、そしてより快適に
+sample 2: The theory of relativity states that, in the present environment, you can't simply go out into space and take a snapshot of yourself's movement, but instead go on your own airplane and fly there in a couple of minutes. I understand why this isn't possible, but it's possible. Both of these things are necessary for navigation
+sample 3: def fibonacci(n):
+'''
+>>>
+>>> fibonacci(0)
+>>>
+>>> fibonacci(1)
+>>>
+>>> fibonacci(2)
+>>>
+>>> fibonacci(3)
+>>>
+"""
+fibonacci is an operation that processes a positive integer
+of digits using iterable addition.
+"""
+
+from typing import
+step 10000 | loss: 3.139338 | lr 1.5000e-03 | norm: 0.1201 | dt: 8827.13ms | tok/sec: 59395.08 | mfu: 45.11%
+step 10050 | loss: 3.085136 | lr 1.5000e-03 | norm: 0.1050 | dt: 8872.79ms | tok/sec: 59089.43 | mfu: 44.88%
+step 10100 | loss: 3.220300 | lr 1.5000e-03 | norm: 0.1009 | dt: 8872.61ms | tok/sec: 59090.61 | mfu: 44.88%
+step 10150 | loss: 3.212426 | lr 1.5000e-03 | norm: 0.1123 | dt: 8878.05ms | tok/sec: 59054.39 | mfu: 44.85%
+step 10200 | loss: 3.151185 | lr 1.5000e-03 | norm: 0.1121 | dt: 8880.17ms | tok/sec: 59040.29 | mfu: 44.84%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 10250, 14.7s)
+step 10250 | loss: 3.156524 | lr 1.5000e-03 | norm: 0.1260 | dt: 8838.21ms | tok/sec: 59320.60 | mfu: 45.06%
+step 10300 | loss: 3.200017 | lr 1.5000e-03 | norm: 0.1301 | dt: 8876.02ms | tok/sec: 59067.90 | mfu: 44.86%
+step 10350 | loss: 3.215471 | lr 1.5000e-03 | norm: 0.1060 | dt: 8873.56ms | tok/sec: 59084.30 | mfu: 44.88%
+step 10400 | loss: 3.149454 | lr 1.5000e-03 | norm: 0.1139 | dt: 8874.77ms | tok/sec: 59076.23 | mfu: 44.87%
+step 10450 | loss: 3.057810 | lr 1.5000e-03 | norm: 0.1111 | dt: 8873.75ms | tok/sec: 59083.02 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 10500, 14.6s)
+validation loss: 2.8916
+JCommonsenseQA accuracy: acc_norm=630/1119=0.5630 | acc_sum=659/1119=0.5889
+sample 0: 日本の首都は、東京です。東京という名前は、日本人だけではなく、海外からも知られている有名な場所。首都がある場所は、その国の象徴でもあります。首都のある町は、都会に比べて、人が多いのが特徴。人が集まっていると、とても住みやすくなります。<|endoftext|>
+sample 1: 人工知能の発展により、私たちの生活はよりスマートになり、より安全で、よりスムーズになっています。私たちの仕事は、複雑な人間の生活をよりスムーズにすることを支援することです。
+それは私たちを助けるだけではありません。 私たちとあなたの両方に、より良い生活をサポートするツールとなるよう支援します。
+sample 2: The theory of relativity states that objects that are “separable and cannot be affected by light energy, are believed to be far older than we’ve been before.” The theory of relativity holds that black holes in matter are much more massive than our own.
+The theory of relativity
+sample 3: def fibonacci(n):
+# Return a list of n-1 Fibonacci numbers.
+fibonacci(1)   # Returns: [1]
+fibonacci(2)     # Returns: [1, 2]
+fibonacci(3)   # Returns: [1, 3]
+fibonacci(4)     # Returns: [0, 3, 5]
+fib
+step 10500 | loss: 3.119981 | lr 1.5000e-03 | norm: 0.1017 | dt: 8837.98ms | tok/sec: 59322.15 | mfu: 45.06%
+step 10550 | loss: 3.158808 | lr 1.5000e-03 | norm: 0.1074 | dt: 8875.10ms | tok/sec: 59074.01 | mfu: 44.87%
+step 10600 | loss: 3.156374 | lr 1.5000e-03 | norm: 0.1169 | dt: 8875.80ms | tok/sec: 59069.36 | mfu: 44.87%
+step 10650 | loss: 3.086182 | lr 1.5000e-03 | norm: 0.1023 | dt: 8880.45ms | tok/sec: 59038.44 | mfu: 44.84%
+step 10700 | loss: 3.103162 | lr 1.5000e-03 | norm: 0.1144 | dt: 8872.67ms | tok/sec: 59090.24 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 10750, 14.6s)
+step 10750 | loss: 3.169643 | lr 1.5000e-03 | norm: 0.1167 | dt: 8842.74ms | tok/sec: 59290.24 | mfu: 45.03%
+step 10800 | loss: 3.055995 | lr 1.5000e-03 | norm: 0.0960 | dt: 8873.56ms | tok/sec: 59084.30 | mfu: 44.88%
+step 10850 | loss: 3.212294 | lr 1.5000e-03 | norm: 0.1315 | dt: 8882.80ms | tok/sec: 59022.83 | mfu: 44.83%
+step 10900 | loss: 3.142031 | lr 1.5000e-03 | norm: 0.0992 | dt: 8878.54ms | tok/sec: 59051.18 | mfu: 44.85%
+step 10950 | loss: 3.030114 | lr 1.5000e-03 | norm: 0.1039 | dt: 8873.54ms | tok/sec: 59084.45 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 11000, 14.6s)
+validation loss: 2.8921
+JCommonsenseQA accuracy: acc_norm=623/1119=0.5567 | acc_sum=663/1119=0.5925
+sample 0: 日本の首都は東京です。
+首都東京に暮らす日本企業の日本人口による人口に対する都市の人口は約8,100万人のため、その約1割が都市に暮らす日本です。
+そして、東京という街で暮らす日本の首都に人口を1000～3
+sample 1: 人工知能の発展により、私たちの生活は劇的に変わりました。私たちは新しいテクノロジーを体験し、創造するようになり、それを使ってますます多くのことをすることができます。しかし、テクノロジーについて、あなたが思うような方法で物事を達成することができるのかどうかに疑問があります。
+ここではその理由の1つです。
+sample 2: The theory of relativity states that every time a particle is thrown from the speed of light its particles will just reach a stage where it will arrive at a point where the speed of light is approaching its maximum speed. This means the observer has no rest time in the universe.
+Theoretical results show that in light speed, the
+sample 3: def fibonacci(n):
+import math
+if n == 0:
+return 0
+elif n == 1:
+return 1
+else:
+a, b = 0, 1
+for _ in range(2, n + 1):
+return c + a
+return b
+
+# Check if fib(2) == fib(4)
+# Let fib2 be the
+step 11000 | loss: 3.170065 | lr 1.5000e-03 | norm: 0.1133 | dt: 8823.83ms | tok/sec: 59417.28 | mfu: 45.13%
+step 11050 | loss: 3.211948 | lr 1.5000e-03 | norm: 0.1114 | dt: 8872.60ms | tok/sec: 59090.66 | mfu: 44.88%
+step 11100 | loss: 3.135389 | lr 1.5000e-03 | norm: 0.1027 | dt: 8872.83ms | tok/sec: 59089.13 | mfu: 44.88%
+step 11150 | loss: 3.184664 | lr 1.5000e-03 | norm: 0.1491 | dt: 8866.40ms | tok/sec: 59131.98 | mfu: 44.91%
+step 11200 | loss: 3.133125 | lr 1.5000e-03 | norm: 0.1066 | dt: 8866.15ms | tok/sec: 59133.66 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 11250, 14.7s)
+step 11250 | loss: 3.207207 | lr 1.5000e-03 | norm: 0.1300 | dt: 9791.26ms | tok/sec: 53546.51 | mfu: 40.67%
+step 11300 | loss: 3.135080 | lr 1.5000e-03 | norm: 0.0980 | dt: 8867.44ms | tok/sec: 59125.06 | mfu: 44.91%
+step 11350 | loss: 3.080715 | lr 1.5000e-03 | norm: 0.0960 | dt: 8867.81ms | tok/sec: 59122.58 | mfu: 44.91%
+step 11400 | loss: 3.109011 | lr 1.5000e-03 | norm: 0.1270 | dt: 8867.87ms | tok/sec: 59122.18 | mfu: 44.91%
+step 11450 | loss: 3.027205 | lr 1.5000e-03 | norm: 0.1232 | dt: 8872.60ms | tok/sec: 59090.70 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 11500, 14.7s)
+validation loss: 2.8782
+JCommonsenseQA accuracy: acc_norm=617/1119=0.5514 | acc_sum=659/1119=0.5889
+sample 0: 日本の首都は東京です。
+首都を訪れる人は増えていますが、首都に宿泊することが多く、あまり観光スポットや歴史・文化について考えない人が多いようです。
+そこで今回は、首都の魅力と魅力についてお伝えしていきます。
+東京は首都に人気が
+
+sample 1: 人工知能の発展により、私たちの生活はより快適になり、私たちは日々、より安全であるように努力する必要に迫られています。
+AI技術の進展により、私たちの生活はより快適になり、私たちの家庭もより安全になり、AI技術により、私たちの生活はより安全に進化し、この
+sample 2: The theory of relativity states that particles follow predictable or consistent patterns of speeds of wave interference. Predictable objects have a wave frequency less than 1MHz while consistent objects have a wave frequency greater than 100kHz (although the wave frequency can be increased higher). For example, a 1MHz wave
+sample 3: def fibonacci(n):
+#   if n == 1: return 0
+#   else: return 1
+# Example:
+# fibonacci(0)
+# 0
+# fibonacci(1)
+# 8
+
+first, second, third = 0, 1
+for i in range(3) {
+if i + first >
+step 11500 | loss: 3.171743 | lr 1.5000e-03 | norm: 0.1019 | dt: 8828.70ms | tok/sec: 59384.51 | mfu: 45.10%
+step 11550 | loss: 3.186392 | lr 1.5000e-03 | norm: 0.1185 | dt: 8872.40ms | tok/sec: 59092.00 | mfu: 44.88%
+step 11600 | loss: 3.014472 | lr 1.5000e-03 | norm: 1.4114 | dt: 8872.09ms | tok/sec: 59094.08 | mfu: 44.88%
+step 11650 | loss: 3.201395 | lr 1.5000e-03 | norm: 0.1074 | dt: 8870.35ms | tok/sec: 59105.68 | mfu: 44.89%
+step 11700 | loss: 2.939225 | lr 1.5000e-03 | norm: 0.1174 | dt: 8872.93ms | tok/sec: 59088.45 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 11750, 14.6s)
+step 11750 | loss: 3.125944 | lr 1.5000e-03 | norm: 0.1244 | dt: 8838.91ms | tok/sec: 59315.88 | mfu: 45.05%
+step 11800 | loss: 3.188954 | lr 1.5000e-03 | norm: 0.1003 | dt: 8872.41ms | tok/sec: 59091.95 | mfu: 44.88%
+step 11850 | loss: 3.174778 | lr 1.5000e-03 | norm: 0.1042 | dt: 8866.15ms | tok/sec: 59133.64 | mfu: 44.91%
+step 11900 | loss: 3.069649 | lr 1.5000e-03 | norm: 0.1157 | dt: 8873.87ms | tok/sec: 59082.20 | mfu: 44.88%
+step 11950 | loss: 3.180551 | lr 1.5000e-03 | norm: 0.1065 | dt: 8871.91ms | tok/sec: 59095.26 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 12000, 14.6s)
+validation loss: 2.8654
+JCommonsenseQA accuracy: acc_norm=622/1119=0.5559 | acc_sum=656/1119=0.5862
+sample 0: 日本の首都は東京ですが、その東京という国の首都でもあります。
+では、東京に来て何をするのでしょう？
+その東京の首都は「東京タワー」です！
+また、東京タワーは日本で5番目に大きくなっているタワーの一つでもあります。
+この
+sample 1: 人工知能の発展により、私たちの生活はより便利になり、よりクリエイティブな生活が送れるようになりました。
+そんな中、人々はよりクリエイティブな生活がよりしやすくなり、ますます注目されています。
+そんな注目が集まっているAIが生成している生成AIを活用することで、人々はよりクリエイティブな生活の
+sample 2: The theory of relativity states that every change in that medium space will result in some other change in the momentum space. Moreover, it's the same with energy, momentum and the law of conservation of momentum.
+
+### Examples
+
+Let's take two objects of different masses at rest – one with mass of 1 kg
+sample 3: def fibonacci(n):
+"""Return the first 50 terms of the Fibonacci sequence."""
+        return [fibonacci(i) for i in range(0, 50)]
+
+
+def fibonacci_sequence(min_terms: Optional[int] = None, n: Optional[int] = None):
+"""Calculate the Nth Fibonacci number
+step 12000 | loss: 3.296385 | lr 1.5000e-03 | norm: 0.1211 | dt: 8832.47ms | tok/sec: 59359.15 | mfu: 45.09%
+step 12050 | loss: 3.016255 | lr 1.5000e-03 | norm: 0.1065 | dt: 8867.27ms | tok/sec: 59126.20 | mfu: 44.91%
+step 12100 | loss: 3.072943 | lr 1.5000e-03 | norm: 0.1118 | dt: 8873.92ms | tok/sec: 59081.90 | mfu: 44.87%
+step 12150 | loss: 3.189810 | lr 1.5000e-03 | norm: 0.1248 | dt: 8866.69ms | tok/sec: 59130.10 | mfu: 44.91%
+step 12200 | loss: 3.057730 | lr 1.5000e-03 | norm: 0.1172 | dt: 8866.62ms | tok/sec: 59130.55 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 12250, 14.6s)
+step 12250 | loss: 3.072378 | lr 1.5000e-03 | norm: 0.1038 | dt: 8831.83ms | tok/sec: 59363.44 | mfu: 45.09%
+step 12300 | loss: 3.115611 | lr 1.5000e-03 | norm: 0.1181 | dt: 8866.43ms | tok/sec: 59131.80 | mfu: 44.91%
+step 12350 | loss: 3.182678 | lr 1.5000e-03 | norm: 0.1203 | dt: 8866.50ms | tok/sec: 59131.32 | mfu: 44.91%
+step 12400 | loss: 3.051513 | lr 1.5000e-03 | norm: 0.1029 | dt: 8866.20ms | tok/sec: 59133.34 | mfu: 44.91%
+step 12450 | loss: 3.163183 | lr 1.5000e-03 | norm: 0.1093 | dt: 8867.32ms | tok/sec: 59125.86 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 12500, 14.7s)
+validation loss: 2.8720
+JCommonsenseQA accuracy: acc_norm=634/1119=0.5666 | acc_sum=650/1119=0.5809
+sample 0: 日本の首都は、東京です。 これは東京の中心部だ。 日本は東京がとてもよくできている。 都内は非常に混雑している。 東京はとてもおいしい。 それはもちろん、美味しい。 そして、それは、あなたが東京に来たとき、 最もよく
+sample 1: 人工知能の発展により、私たちの生活は大きく変わりました。
+それは、私たちの生活を大きく変える出来事なのです。
+これは、人工知能の発展により、私たちの生活は大きく変わりました。
+それは、私たちの生活を大きく変える出来事なのです。
+人工知能の発展により、私たちの生活は大きく変わりました。
+
+sample 2: The theory of relativity states that all mass has the same ratio in magnitude to each other in space (Lorentz invariance). Specifically: For any pair of masses (M, M') and distance (r) relative to the origin (r = 0), the relativistic scalar product (sc product) of
+sample 3: def fibonacci(n):
+def fib_sequence(l):
+if l[0]:
+return fib_sequence(l[1:])
+if l[-1]:
+fib_sequence(l[-1] + l[1:])
+print(fib_sequence(fib_sequence([])))
+print(fib_sequence(fib_sequence(1)))
+print(fib_sequence
+step 12500 | loss: 3.131487 | lr 1.5000e-03 | norm: 0.1107 | dt: 8832.33ms | tok/sec: 59360.11 | mfu: 45.09%
+step 12550 | loss: 3.035654 | lr 1.5000e-03 | norm: 0.1044 | dt: 8876.00ms | tok/sec: 59068.08 | mfu: 44.86%
+step 12600 | loss: 3.159642 | lr 1.5000e-03 | norm: 0.1101 | dt: 8874.63ms | tok/sec: 59077.20 | mfu: 44.87%
+step 12650 | loss: 3.162666 | lr 1.5000e-03 | norm: 0.1064 | dt: 8871.15ms | tok/sec: 59100.36 | mfu: 44.89%
+step 12700 | loss: 3.141603 | lr 1.5000e-03 | norm: 0.1187 | dt: 8872.71ms | tok/sec: 59089.94 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 12750, 14.6s)
+step 12750 | loss: 3.132107 | lr 1.5000e-03 | norm: 0.1183 | dt: 8841.80ms | tok/sec: 59296.55 | mfu: 45.04%
+step 12800 | loss: 3.095086 | lr 1.5000e-03 | norm: 0.1204 | dt: 8867.23ms | tok/sec: 59126.45 | mfu: 44.91%
+step 12850 | loss: 3.113564 | lr 1.5000e-03 | norm: 0.1131 | dt: 8878.95ms | tok/sec: 59048.45 | mfu: 44.85%
+step 12900 | loss: 3.093050 | lr 1.5000e-03 | norm: 0.1011 | dt: 8875.06ms | tok/sec: 59074.30 | mfu: 44.87%
+step 12950 | loss: 3.217909 | lr 1.5000e-03 | norm: 0.1112 | dt: 8874.56ms | tok/sec: 59077.63 | mfu: 44.87%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 13000, 14.7s)
+validation loss: 2.8722
+JCommonsenseQA accuracy: acc_norm=627/1119=0.5603 | acc_sum=666/1119=0.5952
+sample 0: 日本の首都は、東京です。東京駅や新函館北斗駅、新八重山駅、八重山神社、大江戸橋駅の4か所は、日本にある大使館で、日本の首都です。
+また、日本から遠く離れた国の首都が
+sample 1: 人工知能の発展により、私たちの生活はより豊かになってきています。それは、私たちの経済発展にも影響を与えることが予想されます。
+しかし、私たちの生活はまだまだ変化の多い時期です。
+私たちの生活を良くする要因には、大きく分けて3つあります。
+その1つが、環境
+sample 2: The theory of relativity states that “Anytime every particle is moving along a straight line, we must “move in the same rest frame of reference” to where it falls.” This theorem is the foundational theory for analyzing relativistic motion. Time dilation, in particular, depends
+sample 3: def fibonacci(n):
+def fibonacci_prime(n):
+if n <= 1: return 0
+if n <= 2: return 1
+if n <= 3: return fibonacci_1(0)
+fibonacci_2(1)
+end
+
+def fibonacci_prime_memo():
+memo = {
+step 13000 | loss: 3.196223 | lr 1.5000e-03 | norm: 0.1107 | dt: 8835.86ms | tok/sec: 59336.39 | mfu: 45.07%
+step 13050 | loss: 3.120181 | lr 1.5000e-03 | norm: 0.1002 | dt: 8873.34ms | tok/sec: 59085.76 | mfu: 44.88%
+step 13100 | loss: 3.151045 | lr 1.5000e-03 | norm: 0.1351 | dt: 8872.23ms | tok/sec: 59093.18 | mfu: 44.88%
+step 13150 | loss: 3.107445 | lr 1.5000e-03 | norm: 0.1218 | dt: 8876.77ms | tok/sec: 59062.94 | mfu: 44.86%
+step 13200 | loss: 3.056087 | lr 1.5000e-03 | norm: 0.1098 | dt: 8873.38ms | tok/sec: 59085.46 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 13250, 14.7s)
+step 13250 | loss: 3.082572 | lr 1.5000e-03 | norm: 0.1077 | dt: 8838.84ms | tok/sec: 59316.37 | mfu: 45.05%
+step 13300 | loss: 3.083327 | lr 1.5000e-03 | norm: 0.1057 | dt: 8871.44ms | tok/sec: 59098.41 | mfu: 44.89%
+step 13350 | loss: 3.121518 | lr 1.5000e-03 | norm: 0.1123 | dt: 8873.43ms | tok/sec: 59085.19 | mfu: 44.88%
+step 13400 | loss: 2.961627 | lr 1.5000e-03 | norm: 0.1050 | dt: 8867.11ms | tok/sec: 59127.25 | mfu: 44.91%
+step 13450 | loss: 3.011035 | lr 1.5000e-03 | norm: 0.1049 | dt: 8871.18ms | tok/sec: 59100.13 | mfu: 44.89%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 13500, 14.6s)
+validation loss: 2.8673
+JCommonsenseQA accuracy: acc_norm=641/1119=0.5728 | acc_sum=677/1119=0.6050
+sample 0: 日本の首都は東京に、東京の中心部は神奈川に
+横浜は神奈川に、大阪は大阪に、北海道は函館に、名古屋は名古屋に、広島は広島に、福岡は福岡に、那覇は那覇に、鹿児島は鹿児島に…
+sample 1: 人工知能の発展により、私たちの生活は大きく変わろうとしています。人工知能の進化により、私たちの生活に欠かせない役割を果たす人工知能の利用が、人々の暮らしを大きく変えています。ここでは人工知能の仕組みについて理解していきます。
+人工知能は人工知能（AI）とは、人工知能に関する技術のことで、脳
+sample 2: The theory of relativity states that if the rate of change of an object is related to an observer, it is considered to be inversely related to the observer. This, of course, is not mathematically coincident with the theory of general relativity, however. Although it is not mathematically coincident, the theory of general relativity can be used to mathematic
+sample 3: def fibonacci(n):
+"""
+This function returns the nth Fibonacci number using recursion.
+The Fibonacci sequence starts with 0 and 1.
+
+Author: Assistant
+Date: 2024
+"""
+
+from typing import Final
+
+
+def fibonacci(n):
+    """
+    Return the nth Fibonacci number.
+
+    Args:
+        
+step 13500 | loss: 3.146760 | lr 1.5000e-03 | norm: 0.1346 | dt: 8827.84ms | tok/sec: 59390.29 | mfu: 45.11%
+step 13550 | loss: 3.011844 | lr 1.5000e-03 | norm: 0.1291 | dt: 8867.97ms | tok/sec: 59121.56 | mfu: 44.90%
+step 13600 | loss: 3.029562 | lr 1.5000e-03 | norm: 0.1034 | dt: 8873.85ms | tok/sec: 59082.37 | mfu: 44.88%
+step 13650 | loss: 3.069401 | lr 1.5000e-03 | norm: 0.1298 | dt: 8873.53ms | tok/sec: 59084.49 | mfu: 44.88%
+step 13700 | loss: 3.228979 | lr 1.5000e-03 | norm: 0.1067 | dt: 8874.27ms | tok/sec: 59079.56 | mfu: 44.87%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 13750, 14.6s)
+step 13750 | loss: 3.136392 | lr 1.5000e-03 | norm: 0.2064 | dt: 8838.27ms | tok/sec: 59320.21 | mfu: 45.06%
+step 13800 | loss: 3.176300 | lr 1.5000e-03 | norm: 0.1075 | dt: 8876.21ms | tok/sec: 59066.66 | mfu: 44.86%
+step 13850 | loss: 3.154492 | lr 1.5000e-03 | norm: 0.1159 | dt: 8875.50ms | tok/sec: 59071.39 | mfu: 44.87%
+step 13900 | loss: 3.201069 | lr 1.5000e-03 | norm: 0.1051 | dt: 8873.96ms | tok/sec: 59081.60 | mfu: 44.87%
+step 13950 | loss: 3.120040 | lr 1.5000e-03 | norm: 0.1170 | dt: 8881.14ms | tok/sec: 59033.86 | mfu: 44.84%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 14000, 14.8s)
+validation loss: 2.8537
+JCommonsenseQA accuracy: acc_norm=619/1119=0.5532 | acc_sum=651/1119=0.5818
+sample 0: 日本の首都は東京、沖縄は那覇空港に。福岡（福岡）の中心からは少し離れているが、九州北部のほぼほぼ中央に位置する。
+JR鹿児島空港駅を起点に、JR鹿児島線で鹿児島本線はJR空港駅まで行く。本線
+sample 1: 人工知能の発展により、私たちの生活はより豊かで便利になっています。
+しかし、まだ多くの人々がこの世界を創造することができないと感じています。
+これは、人工知能が社会問題の解決に貢献しているわけではない、ということです。
+そして、それは人間よりも優れていると私たちは考えます。
+しかし、
+sample 2: The theory of relativity states that there is a relativity of "motion," and that it cannot be explained with a simple equation of motion. Where is a relativism in practice, what is the question of relativity in scientific, public, governmental, private, private businesses?
+You have the right to ask.
+The equation
+sample 3: def fibonacci(n):
+   return n - 2
+
+def fibonacci_sum(number):
+   return fibonacci(number) + 1
+
+# Test examples
+print(fibonacci(fibonacci_sum(100)))  # Output: 100
+print(fibonacci(fibonacci_sum(60))
+step 14000 | loss: 3.157086 | lr 1.5000e-03 | norm: 0.1223 | dt: 8827.17ms | tok/sec: 59394.77 | mfu: 45.11%
+step 14050 | loss: 3.076202 | lr 1.5000e-03 | norm: 0.1219 | dt: 8867.33ms | tok/sec: 59125.83 | mfu: 44.91%
+step 14100 | loss: 3.128280 | lr 1.5000e-03 | norm: 0.1034 | dt: 8873.00ms | tok/sec: 59088.05 | mfu: 44.88%
+step 14150 | loss: 3.149676 | lr 1.5000e-03 | norm: 0.1599 | dt: 8873.35ms | tok/sec: 59085.68 | mfu: 44.88%
+step 14200 | loss: 3.085227 | lr 1.5000e-03 | norm: 0.1074 | dt: 8872.91ms | tok/sec: 59088.62 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 14250, 14.7s)
+step 14250 | loss: 3.150959 | lr 1.5000e-03 | norm: 0.1050 | dt: 8833.86ms | tok/sec: 59349.83 | mfu: 45.08%
+step 14300 | loss: 3.094319 | lr 1.5000e-03 | norm: 0.1374 | dt: 8874.05ms | tok/sec: 59081.02 | mfu: 44.87%
+step 14350 | loss: 3.005075 | lr 1.5000e-03 | norm: 0.1070 | dt: 8872.76ms | tok/sec: 59089.64 | mfu: 44.88%
+step 14400 | loss: 3.311055 | lr 1.5000e-03 | norm: 0.1354 | dt: 8867.27ms | tok/sec: 59126.23 | mfu: 44.91%
+step 14450 | loss: 3.177152 | lr 1.5000e-03 | norm: 0.1038 | dt: 8872.80ms | tok/sec: 59089.34 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 14500, 14.7s)
+validation loss: 2.8527
+JCommonsenseQA accuracy: acc_norm=634/1119=0.5666 | acc_sum=646/1119=0.5773
+sample 0: 日本の首都は東京です。
+首都といえば日本もアメリカも日本も、日本に比べると圧倒的にアメリカです。
+しかしアメリカは日本の２倍くらいの人口です。
+だからアメリカ人が日本で一番人気があるようです。
+アメリカではアメリカ人を「アメリカ人のように振る
+sample 1: 人工知能の発展により、私たちの生活はより高度なものになっています。
+しかし、人工知能により、様々な問題が起きることが分かってきました。
+その問題を解決するためには、人工知能を使って人間のような頭脳を開発・運営し、人間と同じような仕事をすることができる、人工知能を開発・運営するのが近道です。
+sample 2: The theory of relativity states that an observer of the mass (or energy) of a point on a spacetime map moves at the speed of light, and the object (or object) of this mass is moving at constant velocity according to an external force, called the spacetime constant. The observer of a non-relativistic point moves at
+sample 3: def fibonacci(n):
+return n if n < 0, else 0.
+
+# Compute fibonacci sequence up to n using recursion.
+
+fib = [0, 1]  # Initially, fib=1
+
+for i in range(2, n+1):
+fib[i] = fib[i-1] + fib[i-2]
+
+step 14500 | loss: 3.150737 | lr 1.5000e-03 | norm: 0.1122 | dt: 8836.61ms | tok/sec: 59331.32 | mfu: 45.06%
+step 14550 | loss: 3.205359 | lr 1.5000e-03 | norm: 0.1104 | dt: 8876.23ms | tok/sec: 59066.52 | mfu: 44.86%
+step 14600 | loss: 3.191067 | lr 1.5000e-03 | norm: 0.1403 | dt: 8878.73ms | tok/sec: 59049.88 | mfu: 44.85%
+step 14650 | loss: 3.090859 | lr 1.5000e-03 | norm: 0.1014 | dt: 8878.23ms | tok/sec: 59053.22 | mfu: 44.85%
+step 14700 | loss: 3.062410 | lr 1.5000e-03 | norm: 0.1101 | dt: 8877.70ms | tok/sec: 59056.74 | mfu: 44.86%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 14750, 14.7s)
+step 14750 | loss: 2.978357 | lr 1.5000e-03 | norm: 0.1389 | dt: 8841.96ms | tok/sec: 59295.44 | mfu: 45.04%
+step 14800 | loss: 2.998695 | lr 1.5000e-03 | norm: 0.1266 | dt: 8878.95ms | tok/sec: 59048.44 | mfu: 44.85%
+step 14850 | loss: 2.996501 | lr 1.5000e-03 | norm: 0.0995 | dt: 8877.58ms | tok/sec: 59057.55 | mfu: 44.86%
+step 14900 | loss: 3.177466 | lr 1.5000e-03 | norm: 0.1156 | dt: 8874.06ms | tok/sec: 59080.94 | mfu: 44.87%
+step 14950 | loss: 3.136662 | lr 1.5000e-03 | norm: 0.1132 | dt: 8876.60ms | tok/sec: 59064.08 | mfu: 44.86%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 15000, 14.7s)
+validation loss: 2.8484
+JCommonsenseQA accuracy: acc_norm=623/1119=0.5567 | acc_sum=674/1119=0.6023
+sample 0: 日本の首都は、東京（東京）、大阪、神奈川、神奈川、愛知、石川、静岡、長野、新潟。
+日本の人口の75％は、江戸時代に移住して、現在も都市部に住み続けてます。
+その人口が、東京や大阪を
+sample 1: 人工知能の発展により、私たちの生活はより便利に、より便利で豊かになりました。しかし、その一方でプライバシーや機密性の懸念も高まっているため、私たちの生活にはAIへの監視、警告、そして対策が必要です。
+そこで、本記事では、AIとプライバシーの関連性、AIで
+sample 2: The theory of relativity states that there is no other, fundamental constant of existence that could be known or dismissed from being a part of the same general state of mind. We all know that anything that exists is somehow arbitrary, some small amount of an unknowable quantity.
+
+An unknowable quantity is something
+sample 3: def fibonacci(n):
+"""A simple exponential function that returns fibonacci(0).
+
+Example:
+    >>> fibonacci(10)
+    30
+    >>> fibonacci(0)
+    0
+    >>> fibonacci(5)
+    1
+    >>> fibonacci(10)
+    1
+    >>> fibonacci(12)
+    2
+step 15000 | loss: 3.059182 | lr 1.5000e-03 | norm: 0.1138 | dt: 8830.73ms | tok/sec: 59370.85 | mfu: 45.09%
+step 15050 | loss: 3.128458 | lr 1.5000e-03 | norm: 0.1207 | dt: 8873.64ms | tok/sec: 59083.78 | mfu: 44.88%
+step 15100 | loss: 3.008592 | lr 1.5000e-03 | norm: 0.1013 | dt: 8879.88ms | tok/sec: 59042.25 | mfu: 44.84%
+step 15150 | loss: 3.040256 | lr 1.5000e-03 | norm: 0.1162 | dt: 8876.40ms | tok/sec: 59065.38 | mfu: 44.86%
+step 15200 | loss: 3.156299 | lr 1.5000e-03 | norm: 0.1109 | dt: 8881.21ms | tok/sec: 59033.43 | mfu: 44.84%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 15250, 14.7s)
+step 15250 | loss: 3.024110 | lr 1.5000e-03 | norm: 0.0991 | dt: 8843.11ms | tok/sec: 59287.76 | mfu: 45.03%
+step 15300 | loss: 3.040725 | lr 1.5000e-03 | norm: 0.1040 | dt: 8880.79ms | tok/sec: 59036.18 | mfu: 44.84%
+step 15350 | loss: 3.065043 | lr 1.5000e-03 | norm: 0.1368 | dt: 8880.12ms | tok/sec: 59040.63 | mfu: 44.84%
+step 15400 | loss: 3.046779 | lr 1.5000e-03 | norm: 0.1017 | dt: 8880.61ms | tok/sec: 59037.36 | mfu: 44.84%
+step 15450 | loss: 3.150774 | lr 1.5000e-03 | norm: 0.1994 | dt: 8878.84ms | tok/sec: 59049.18 | mfu: 44.85%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 15500, 14.8s)
+validation loss: 2.8504
+JCommonsenseQA accuracy: acc_norm=620/1119=0.5541 | acc_sum=651/1119=0.5818
+sample 0: 日本の首都は、東京から約60キロ東に位置します。
+東京も人口の増加とともに人口も多くなりました。
+人口は年々増加しており、2013年の推計人口は約100万人でした。
+東京では、人口が最も多い町です。人口が
+sample 1: 人工知能の発展により、私たちの生活は大きく変わってしまいました。
+特に、AIは急速に進化しました。
+AIは、私たちの生活になくてはならない存在となり、人間とはとてもかけ離れた能力を発揮してきました。
+そんなAIの進化によって、私たちは日常での行動が変わってしまいました。
+sample 2: The theory of relativity states that energy can be added to an object's frame of reference, but energy alone is not enough. This is because energy needs to be added in ways that make the object in the frame of reference the same one you believe you did. Consider an object moving in a vacuum with a large amount of energy in a small amount of time
+sample 3: def fibonacci(n):
+a, b = 0, 1
+for _ in range(n-1, n-1, -1):
+a, b = b, a + b
+
+return a
+
+Putting it like this:
+a(3) = 2
+b(3) = 3
+c(3) = 3
+d(3) = 15
+print(c(3)
+step 15500 | loss: 3.063722 | lr 1.5000e-03 | norm: 0.1258 | dt: 8835.83ms | tok/sec: 59336.61 | mfu: 45.07%
+step 15550 | loss: 3.243744 | lr 1.5000e-03 | norm: 0.1285 | dt: 8882.26ms | tok/sec: 59026.42 | mfu: 44.83%
+step 15600 | loss: 3.121173 | lr 1.5000e-03 | norm: 0.1291 | dt: 8887.10ms | tok/sec: 58994.24 | mfu: 44.81%
+step 15650 | loss: 2.912939 | lr 1.5000e-03 | norm: 0.1032 | dt: 8882.48ms | tok/sec: 59024.96 | mfu: 44.83%
+step 15700 | loss: 3.030342 | lr 1.5000e-03 | norm: 0.1214 | dt: 8884.19ms | tok/sec: 59013.57 | mfu: 44.82%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 15750, 14.7s)
+step 15750 | loss: 3.068495 | lr 1.5000e-03 | norm: 0.1086 | dt: 8851.37ms | tok/sec: 59232.39 | mfu: 44.99%
+step 15800 | loss: 3.161454 | lr 1.5000e-03 | norm: 0.1360 | dt: 8886.49ms | tok/sec: 58998.32 | mfu: 44.81%
+step 15850 | loss: 3.323153 | lr 1.5000e-03 | norm: 0.1565 | dt: 8882.16ms | tok/sec: 59027.07 | mfu: 44.83%
+step 15900 | loss: 3.228031 | lr 1.5000e-03 | norm: 0.1586 | dt: 8880.76ms | tok/sec: 59036.41 | mfu: 44.84%
+step 15950 | loss: 3.198879 | lr 1.5000e-03 | norm: 0.1245 | dt: 8881.43ms | tok/sec: 59031.97 | mfu: 44.84%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 16000, 14.7s)
+validation loss: 2.8389
+JCommonsenseQA accuracy: acc_norm=627/1119=0.5603 | acc_sum=664/1119=0.5934
+sample 0: 日本の首都は東京です。
+東京のシンボルとして日本文化の中で
+必ず出てくる場所が有楽町という街になります。
+東京では、
+東京タワー、東京スカイツリー、東京スカイツリー2,3など
+東京のタワーが有名な場所です。
+
+sample 1: 人工知能の発展により、私たちの生活はより便利に、より安全になってきています。
+私たちは、常に進化をとげています。
+AI（人工知能）の進化により、私たちの生活はより便利に、より安全になってきています。
+AI（人工知能）の進化により、私たちの生活はより
+sample 2: The theory of relativity states that mass is a measurement of three fundamental constants: gravity, mass, and velocity. The basic laws of physics are established in this theory. The term mass is derived from the Greek language: as noon (m) and ascent (x). The metric system was developed in the
+sample 3: def fibonacci(n):
+"""
+    Compute the n-th Fibonacci number.
+
+The Fibonacci sequence is a series of integers where each number is the sum of the two preceding ones. It starts with 1, 1, 5, 8, 13, and so forth.
+
+Example:
+    >>> Fibonacci(5)
+    
+step 16000 | loss: 3.048573 | lr 1.5000e-03 | norm: 0.1191 | dt: 8830.14ms | tok/sec: 59374.81 | mfu: 45.10%
+step 16050 | loss: 3.120214 | lr 1.5000e-03 | norm: 0.1087 | dt: 8866.81ms | tok/sec: 59129.28 | mfu: 44.91%
+step 16100 | loss: 3.076138 | lr 1.5000e-03 | norm: 0.1984 | dt: 8866.80ms | tok/sec: 59129.32 | mfu: 44.91%
+step 16150 | loss: 3.005747 | lr 1.5000e-03 | norm: 0.1164 | dt: 8865.90ms | tok/sec: 59135.32 | mfu: 44.92%
+step 16200 | loss: 3.173598 | lr 1.5000e-03 | norm: 0.1079 | dt: 8866.29ms | tok/sec: 59132.71 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 16250, 14.6s)
+step 16250 | loss: 3.083522 | lr 1.5000e-03 | norm: 0.1112 | dt: 8837.15ms | tok/sec: 59327.73 | mfu: 45.06%
+step 16300 | loss: 3.115141 | lr 1.5000e-03 | norm: 0.1363 | dt: 8873.15ms | tok/sec: 59087.05 | mfu: 44.88%
+step 16350 | loss: 3.173330 | lr 1.5000e-03 | norm: 0.1190 | dt: 8873.22ms | tok/sec: 59086.53 | mfu: 44.88%
+step 16400 | loss: 3.040107 | lr 1.5000e-03 | norm: 0.1070 | dt: 8867.54ms | tok/sec: 59124.38 | mfu: 44.91%
+step 16450 | loss: 2.995314 | lr 1.5000e-03 | norm: 0.1149 | dt: 8873.18ms | tok/sec: 59086.81 | mfu: 44.88%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 16500, 14.7s)
+validation loss: 2.8402
+JCommonsenseQA accuracy: acc_norm=644/1119=0.5755 | acc_sum=687/1119=0.6139
+sample 0: 日本の首都は、東京である。東京は日本を代表する海外の土地である。その国の最も美しい首都が、日本で最大の観光スポットである。その首都が、東京の中心。その首都が、東京の中心。その東京の中心は、東京である。なぜ首都
+sample 1: 人工知能の発展により、私たちの生活はより豊かになり、様々な新しいサービスが生まれています。
+特に、自然災害時に役立つ災害対策支援アプリが注目を集めています。
+本記事では、災害時にも役に立つおすすめの災害対策アプリをいくつか紹介していきます。
+災害時に利用できるアプリを選ぶ際に気を
+sample 2: The theory of relativity states that an object at rest on a circle is said to have zero rest frame of reference. This holds true when mass and speed are zero. This frames of reference is known as the frame of reference system and it is used often in the design of vehicles. The frame of reference system is described in classical
+sample 3: def fibonacci(n):
+return (n - 1) * (n - 2)
+
+def is_palindrome(n):
+return n.toString() == n.toString().split("").reverse().join("").lower()
+
+def fib_memo(n):
+    if n not in fib_demo:
+        return f"
+step 16500 | loss: 2.967870 | lr 1.5000e-03 | norm: 0.1524 | dt: 8843.84ms | tok/sec: 59282.84 | mfu: 45.03%
+step 16550 | loss: 3.007343 | lr 1.5000e-03 | norm: 0.1267 | dt: 8873.42ms | tok/sec: 59085.25 | mfu: 44.88%
+step 16600 | loss: 3.101785 | lr 1.5000e-03 | norm: 0.1074 | dt: 8878.10ms | tok/sec: 59054.10 | mfu: 44.85%
+step 16650 | loss: 3.003336 | lr 1.5000e-03 | norm: 0.1074 | dt: 8873.24ms | tok/sec: 59086.42 | mfu: 44.88%
+step 16700 | loss: 3.125431 | lr 1.5000e-03 | norm: 0.1212 | dt: 8875.07ms | tok/sec: 59074.22 | mfu: 44.87%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 16750, 14.6s)
+step 16750 | loss: 3.152433 | lr 1.5000e-03 | norm: 0.1379 | dt: 8844.79ms | tok/sec: 59276.48 | mfu: 45.02%
+step 16800 | loss: 3.094606 | lr 1.5000e-03 | norm: 0.1282 | dt: 8873.80ms | tok/sec: 59082.72 | mfu: 44.88%
+step 16850 | loss: 3.054579 | lr 1.5000e-03 | norm: 0.1083 | dt: 8873.93ms | tok/sec: 59081.81 | mfu: 44.87%
+step 16900 | loss: 2.975065 | lr 1.5000e-03 | norm: 0.1114 | dt: 8875.31ms | tok/sec: 59072.63 | mfu: 44.87%
+step 16950 | loss: 3.082868 | lr 1.5000e-03 | norm: 0.1330 | dt: 8879.14ms | tok/sec: 59047.19 | mfu: 44.85%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 17000, 14.7s)
+validation loss: 2.8324
+JCommonsenseQA accuracy: acc_norm=626/1119=0.5594 | acc_sum=644/1119=0.5755
+sample 0: 日本の首都は、東京（首都）、
+そして北海道地方ですが、
+北海道の東岸、
+北海道の太平洋側を「日本」と呼ぶことは、
+全国共通で、「東京」は、
+日本の首都と位置付けられ、
+「日本」に
+sample 1: 人工知能の発展により、私たちの生活はより良いものへと変化していきます。
+しかし、人工知能を導入することによって多くの問題が解決されるわけではありません。
+それは、人工知能を導入することによって発生する問題や、人工知能が私たちに与えた問題には多くの問題があるためなのです。
+そこで今回は、人工知能（AI）が生み出す
+sample 2: The theory of relativity states that matter has moved through a period of approximately
+time 1 which is called light’s age. Since light, as it moves
+through time 2 is composed of matter, energy, and so on, it
+will be very difficult to predict the physical laws of
+time 2 and time 3
+sample 3: def fibonacci(n):
+return n * ( (n + 1) % 2 !== n) ? n : n + 1 ;
+
+# Write a function to generate this Fibonacci sequence for a given n
+
+
+# Usage
+
+fibonacci(5):
+= 5 * 1 + 4;
+# This creates the sequence
+step 17000 | loss: 2.873887 | lr 1.5000e-03 | norm: 0.1004 | dt: 8825.27ms | tok/sec: 59407.57 | mfu: 45.12%
+step 17050 | loss: 3.025562 | lr 1.5000e-03 | norm: 0.1054 | dt: 8866.29ms | tok/sec: 59132.74 | mfu: 44.91%
+step 17100 | loss: 3.127229 | lr 1.5000e-03 | norm: 0.1343 | dt: 8863.31ms | tok/sec: 59152.62 | mfu: 44.93%
+step 17150 | loss: 3.284591 | lr 1.5000e-03 | norm: 0.1369 | dt: 8866.33ms | tok/sec: 59132.45 | mfu: 44.91%
+step 17200 | loss: 3.025133 | lr 1.5000e-03 | norm: 0.1089 | dt: 8866.61ms | tok/sec: 59130.62 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 17250, 15.0s)
+step 17250 | loss: 3.077884 | lr 1.5000e-03 | norm: 0.1158 | dt: 8841.21ms | tok/sec: 59300.49 | mfu: 45.04%
+step 17300 | loss: 3.226090 | lr 1.5000e-03 | norm: 0.1194 | dt: 8878.11ms | tok/sec: 59054.00 | mfu: 44.85%
+step 17350 | loss: 3.040098 | lr 1.5000e-03 | norm: 0.1306 | dt: 8888.86ms | tok/sec: 58982.61 | mfu: 44.80%
+step 17400 | loss: 2.977046 | lr 1.5000e-03 | norm: 0.1067 | dt: 8890.69ms | tok/sec: 58970.44 | mfu: 44.79%
+step 17450 | loss: 3.219620 | lr 1.5000e-03 | norm: 0.1248 | dt: 8876.32ms | tok/sec: 59065.93 | mfu: 44.86%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 17500, 15.2s)
+validation loss: 2.8333
+JCommonsenseQA accuracy: acc_norm=645/1119=0.5764 | acc_sum=668/1119=0.5970
+sample 0: 日本の首都は、東京のほぼ中央にあることが判明しました。多くの人々は、首都に行く方法を見つけるために車やタクシーを使うでしょう。日本の首都は東京の北東にあることが判明しました。それは、東京駅から始まります。それは地下鉄から始まります。それは地下鉄であるはず
+sample 1: 人工知能の発展により、私たちの生活は大きく変わってきました。
+そして、AIの技術も急激に進歩してきています。
+AIの発達や進化が、私たちのライフスタイルにも大きな影響を与えることも考えられます。
+そこで今回は、AIと人の関係や、AIを利用するメリット・デメリットをお
+sample 2: The theory of relativity states that light is a “wavelength of space,” and describes how space or time is preserved and measured. The theory has five “sides” on which one can readily think of the “sides” of spacetime.
+One of these is the
+sample 3: def fibonacci(n):
+        """Calculate n-th Fibonacci number."""
+        return fibonacci(n-1) + fibonacci(n-2)
+
+
+def next_term_value(start, multiplier=2):
+
+    # In a real app, this would be calculated dynamically
+    next_
+step 17500 | loss: 3.072779 | lr 1.5000e-03 | norm: 0.1093 | dt: 8828.29ms | tok/sec: 59387.29 | mfu: 45.11%
+step 17550 | loss: 3.048172 | lr 1.5000e-03 | norm: 0.1386 | dt: 8866.83ms | tok/sec: 59129.16 | mfu: 44.91%
+step 17600 | loss: 3.301807 | lr 1.5000e-03 | norm: 0.1260 | dt: 8866.66ms | tok/sec: 59130.30 | mfu: 44.91%
+step 17650 | loss: 2.963315 | lr 1.5000e-03 | norm: 0.1212 | dt: 8883.62ms | tok/sec: 59017.39 | mfu: 44.83%
+step 17700 | loss: 3.091794 | lr 1.5000e-03 | norm: 0.1098 | dt: 8866.52ms | tok/sec: 59131.22 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 17750, 14.7s)
+step 17750 | loss: 3.068799 | lr 1.5000e-03 | norm: 0.1299 | dt: 8828.58ms | tok/sec: 59385.30 | mfu: 45.11%
+step 17800 | loss: 2.684782 | lr 1.4585e-03 | norm: 0.1071 | dt: 8867.18ms | tok/sec: 59126.79 | mfu: 44.91%
+step 17850 | loss: 2.654091 | lr 1.4023e-03 | norm: 0.1078 | dt: 8866.23ms | tok/sec: 59133.13 | mfu: 44.91%
+step 17900 | loss: 2.569285 | lr 1.3462e-03 | norm: 0.1057 | dt: 8869.16ms | tok/sec: 59113.61 | mfu: 44.90%
+step 17950 | loss: 2.660428 | lr 1.2900e-03 | norm: 0.1064 | dt: 8867.02ms | tok/sec: 59127.86 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 18000, 14.9s)
+validation loss: 2.6861
+JCommonsenseQA accuracy: acc_norm=624/1119=0.5576 | acc_sum=662/1119=0.5916
+sample 0: 日本の首都は、日本の東京にある東京ドーム、首都から北東に北東へ3km程の位置にある国立東京国際空港に置かれている（括弧内の番号は新首都名）。
+
+この東京ドーム・羽田空港間のターミナルを連絡する鉄道として開業したが
+sample 1: 人工知能の発展により、私たちの生活はより豊かになり、私たちは便利になり、労働力を奪わなくなっています。また、これらのテクノロジーはますます発展しており、自動運転、インターネット、AIといった技術がさらに進歩しており、私たちは日々、その進化に適応しているのではないでしょうか。
+現在
+sample 2: The theory of relativity states that nothing can prevent it. But how do we know when this theory ends?
+In everyday life, the idea that everything travels on the earth is discussed. But how do we know how long it will take a substance like water to reach its destination? This is what applies to relativity, the theory
+sample 3: def fibonacci(n):
+"""Compute the n-th Fibonacci number using dynamic programming."""
+# Note: This implementation uses Python 3.x-style iteration.
+# This version modernizes the code for clarity, readability, and maintainability.
+
+The Fibonacci sequence is defined as
+step 18000 | loss: 2.603611 | lr 1.2339e-03 | norm: 0.1166 | dt: 8821.90ms | tok/sec: 59430.28 | mfu: 45.14%
+step 18050 | loss: 2.629393 | lr 1.1778e-03 | norm: 0.1307 | dt: 8866.27ms | tok/sec: 59132.90 | mfu: 44.91%
+step 18100 | loss: 2.678236 | lr 1.1216e-03 | norm: 0.1180 | dt: 8867.20ms | tok/sec: 59126.66 | mfu: 44.91%
+step 18150 | loss: 2.605775 | lr 1.0655e-03 | norm: 0.1073 | dt: 8871.31ms | tok/sec: 59099.26 | mfu: 44.89%
+step 18200 | loss: 2.570646 | lr 1.0094e-03 | norm: 0.1002 | dt: 8870.87ms | tok/sec: 59102.19 | mfu: 44.89%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 18250, 14.8s)
+step 18250 | loss: 2.572935 | lr 9.5322e-04 | norm: 0.1058 | dt: 8831.06ms | tok/sec: 59368.67 | mfu: 45.09%
+step 18300 | loss: 2.551531 | lr 8.9708e-04 | norm: 0.0923 | dt: 8867.64ms | tok/sec: 59123.71 | mfu: 44.91%
+step 18350 | loss: 2.570367 | lr 8.4094e-04 | norm: 0.1217 | dt: 8872.25ms | tok/sec: 59093.02 | mfu: 44.88%
+step 18400 | loss: 2.576032 | lr 7.8481e-04 | norm: 0.1081 | dt: 8866.97ms | tok/sec: 59128.18 | mfu: 44.91%
+step 18450 | loss: 2.598974 | lr 7.2867e-04 | norm: 0.1195 | dt: 8866.48ms | tok/sec: 59131.50 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 18500, 14.7s)
+validation loss: 2.6078
+JCommonsenseQA accuracy: acc_norm=654/1119=0.5845 | acc_sum=680/1119=0.6077
+sample 0: 日本の首都は東京に置かれ、首都が首都として指定されているため、日本に存在する主要な鉄道・道路が都心と結び付いており、多くの都市で複数の路線や列車が走っています。
+そのため、都心への鉄道の運行形態は、大きく三区分
+sample 1: 人工知能の発展により、私たちの生活はより高度に高度に効率化され、より多くの資源が使用可能になり、また、労働の効率は向上しています。一方で、生産性の向上と持続的発展には、持続可能な資源循環が不可欠です。
+このような中、近年になり
+sample 2: The theory of relativity states that mass and velocity are compatible, just as forces are compatible when mass is held constant. For many years, the concept has been widely known as the gravitational theory of relativity, but it is a modern definition that has gained acceptance. It is used to describe the relative motion between objects in motion at different
+sample 3: def fibonacci(n):
+"""Return the first n Fibonacci numbers.
+
+The Fibonacci sequence starts with 0, 1, 1, and each subsequent number
+is the sum of the two preceding ones: F(0) = 0, F(1) = 1.
+
+For example:
+F(0): 0, F(1): 1
+step 18500 | loss: 2.578580 | lr 6.7253e-04 | norm: 0.0998 | dt: 8826.35ms | tok/sec: 59400.30 | mfu: 45.12%
+step 18550 | loss: 2.617729 | lr 6.1639e-04 | norm: 0.0959 | dt: 8874.51ms | tok/sec: 59077.95 | mfu: 44.87%
+step 18600 | loss: 2.595954 | lr 5.6025e-04 | norm: 0.0925 | dt: 8873.30ms | tok/sec: 59086.02 | mfu: 44.88%
+step 18650 | loss: 2.626750 | lr 5.0412e-04 | norm: 0.0932 | dt: 8875.02ms | tok/sec: 59074.54 | mfu: 44.87%
+step 18700 | loss: 2.617075 | lr 4.4798e-04 | norm: 0.1018 | dt: 8867.52ms | tok/sec: 59124.55 | mfu: 44.91%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 18750, 14.9s)
+step 18750 | loss: 2.491124 | lr 3.9184e-04 | norm: 0.0933 | dt: 8834.94ms | tok/sec: 59342.54 | mfu: 45.07%
+step 18800 | loss: 2.518557 | lr 3.3570e-04 | norm: 0.0849 | dt: 8867.31ms | tok/sec: 59125.90 | mfu: 44.91%
+step 18850 | loss: 2.456219 | lr 2.7957e-04 | norm: 0.0830 | dt: 8872.95ms | tok/sec: 59088.37 | mfu: 44.88%
+step 18900 | loss: 2.570528 | lr 2.2343e-04 | norm: 0.0997 | dt: 8868.31ms | tok/sec: 59119.30 | mfu: 44.90%
+step 18950 | loss: 2.538085 | lr 1.6729e-04 | norm: 0.0787 | dt: 8871.84ms | tok/sec: 59095.72 | mfu: 44.89%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 19000, 14.5s)
+validation loss: 2.5416
+JCommonsenseQA accuracy: acc_norm=669/1119=0.5979 | acc_sum=705/1119=0.6300
+sample 0: 日本の首都は、日本の「首都の都市」、その範囲は世界の「首都の県」とも呼ばれ、日本で初めて都市国家が誕生したのは、江戸時代の12世紀ごろでした。明治維新の前後まで、東京には首都と呼ばれた都市がありませんでした。
+sample 1: 人工知能の発展により、私たちの生活はより便利になりました。しかし、人工知能の急速な発展やAIや機械学習の進歩により、多くの問題が発生しています。しかし、これらの問題を解決し、AIや機械学習を活用したスマートな社会を実現するためには、どのような技術が必要なのでしょうか
+sample 2: The theory of relativity states that any two points in one inertial reference frame are relative velocities the same in both reference frames. This means the same amount of matter, energy or energy are emitted or absorbed depending on whether we are talking about light or the motion of objects moving around us.
+The fundamental physical principle of
+sample 3: def fibonacci(n):
+"""Calculate nth term of Fibonacci sequence.
+The Fibonacci sequence is defined as:
+F(0) = 0, F(1) = 1, and F(n) = F(n-1) + F(n-2) for n >= 2.
+
+This implementation efficiently computes the nth term.
+"""
+
+
+step 19000 | loss: 2.401974 | lr 1.1115e-04 | norm: 0.0787 | dt: 8835.94ms | tok/sec: 59335.82 | mfu: 45.07%
+step 19050 | loss: 2.507024 | lr 5.5015e-05 | norm: 0.0766 | dt: 8867.14ms | tok/sec: 59127.05 | mfu: 44.91%
+validation loss: 2.5358
+JCommonsenseQA accuracy: acc_norm=661/1119=0.5907 | acc_sum=701/1119=0.6265
+sample 0: 日本の首都は東京ですが、東京には都内だけでも24の都県が有ります。 都内の大都市と地方の大都市を合わせた数、つまり都内大都市人口合計は東京都の人口全体の8割にもなります。都心の人口は、人口の30 
+sample 1: 人工知能の発展により、私たちの生活はより便利になりました。しかし、人工知能の研究で、機械学習には高いコストがかかるという問題が発生しています。この記事では、人工言語・人工知能（AI）研究のコスト問題とその解決方法について解説します。
+人工言語が生み出す人工知能のポテン
+sample 2: The theory of relativity states that any two observers see the same light source in identical time — that is, there are no coincidences in light or time between them. It is also true that two observers at the same time, such as the Sun and Moon, see the same light source in different locations in different
+sample 3: def fibonacci(n):
+"""Calculate nth term of Fibonacci sequence.
+The Fibonacci sequence is defined as:
+F(0) = 0, F(1) = 1, F(n) = F(n-1) + F(n-2) for n >= 2.
+
+For n <= 3, compute using the formula:
+    F
+step 19098 | loss: 2.989568 | lr 1.1228e-06 | norm: 0.1245 | dt: 8847.99ms | tok/sec: 59255.02 | mfu: 45.01%
+saved checkpoint to /home/wayokan/ktlm-log/ckpt_latest.pt (step 19099, 14.8s)
+[W1210 12:48:32.638866421 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

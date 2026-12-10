@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Training data and logs
+fineweb2_edu_ja/
+fineweb2_edu_ja_10B/
+log/
+kototoklm-pretrain-10B-shards/
+
+# Checkpoints
+*.pt

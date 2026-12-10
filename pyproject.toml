@@ -1,0 +1,28 @@
+[project]
+name = "kototokgpt"
+version = "0.1.0"
+description = "KototokLM-2-580M: a 580M Qwen3-style LM (RoPE, RMSNorm, SwiGLU, QK-Norm) pretrained from scratch with the kototok tokenizer"
+readme = "README.md"
+authors = [
+    { name = "midorin-Linux", email = "moriya@suwako.me" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=5.2.0",
+    "numpy>=2.5.5",
+    "tokenizers>=0.23.3",
+    "torch",
+    "tqdm",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
