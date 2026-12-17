@@ -108,6 +108,8 @@ def save_tokenizer(out_dir, eot, max_len):
     tc = json.load(open(path))
     tc["tokenizer_class"] = "PreTrainedTokenizerFast"
     tc["clean_up_tokenization_spaces"] = False
+    # 4 系の PreTrainedTokenizerFast は token_type_ids も返し、Qwen3 の generate(**inputs) がエラーになるので出さない
+    tc["model_input_names"] = ["input_ids", "attention_mask"]
     json.dump(tc, open(path, "w"), indent=2, ensure_ascii=False)
     return fast
 
